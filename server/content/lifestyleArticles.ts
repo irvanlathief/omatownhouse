@@ -8508,4 +8508,98 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "pt-pma-annual-compliance-indonesia-bali",
+    title: "PT PMA Annual Compliance in Indonesia: What Owners Must Do",
+    category: "investment",
+    imageUrl: "/blog/pt-pma-compliance-tax-deadline-desk.webp",
+    sortOrder: 132,
+    metaDescription:
+      "What PT PMA annual compliance in Indonesia requires: monthly 10% rental tax, CIT return by April 30, LKPM reports quarterly, MOLHR report, and BPJS enrollment.",
+    body: `<p>A PT PMA holding a Bali villa faces seven distinct compliance obligations running in parallel, not a single annual tax return. The tax authority (DGT), corporate regulator MOLHR, investment agency BKPM, and social security administrator BPJS each set independent deadlines, and each can impose sanctions independently.</p>
+<p>The largest monthly obligation is the <strong>10% final withholding tax on gross villa rental receipts</strong> under <a href="https://pajak.go.id/en/income-tax-article-4-paragraph-2" data-external="true">PPh Article 4(2)</a>. This applies to the full gross rent with no deduction for maintenance costs or management fees. For short-term villa rentals where guests are individuals, the PT PMA self-remits: payment deposited by the 10th of the following month via the <a href="https://pajak.go.id" data-external="true">Coretax</a> platform, with a return filed by the 20th. Missing a monthly deposit triggers interest at 2% per month on the amount outstanding.</p>
+<p>The annual Corporate Income Tax return (SPT Tahunan Badan) is due <strong>April 30</strong>. The CIT rate is 22% on net taxable profit. For a villa company, the critical point is that rental income taxed under PPh 4(2) is a "final" item and is excluded from the CIT taxable base entirely. A company whose only income is villa rental may owe zero additional CIT on the annual return, but the return must still be filed. All filings now go through Coretax, which replaced the prior e-Filing and e-SPT systems. For the 2025 tax year, the DGT extended the deadline to May 31, 2026, in response to difficulties with the Coretax platform rollout.</p>
+<p>A new corporate filing obligation took effect in December 2025. <a href="https://www.makarim.com/news/new-annual-general-meeting-of-shareholders-reporting-obligations-what-businesses-need-to-know" data-external="true">Permenkum No. 49/2025</a> requires directors to present an annual report to a General Meeting of Shareholders (AGMS) within 6 months of year-end, then record and file the AGMS result through the SABH (AHU) portal within 30 days. Companies that do not comply face blocked SABH access from January 2, 2027. SABH is the portal used for every corporate change: share transfers, director appointments, and dissolution filings. For FY2025 reports, the transition deadline is December 31, 2026.</p>
+<p>PT PMAs must also file quarterly investment activity reports (LKPM) through the <a href="https://oss.go.id" data-external="true">OSS system</a>. Because PT PMAs are classified as "large-scale" investors under BKPM rules regardless of actual investment size, quarterly rather than semi-annual filings apply. Under BKPM Regulation 5/2025, deadlines are the 15th of the month following each quarter. Zero-revenue quarters still require a nil submission, and a report only counts as filed once the regional investment office approves it as "Disetujui" in the system.</p>
+<p>Any employment relationship, including one resident employee, triggers enrollment in both BPJS Ketenagakerjaan (covering work accidents, death benefit, old-age savings, and pension) and BPJS Kesehatan (health insurance). The combined employer contribution runs approximately 6.46% of wages under BPJS Ketenagakerjaan programs, plus 4% for health insurance, capped at IDR 480,000 per employee per month. Foreign directors working in Indonesia for 6 or more months per year must personally enroll in both programs, as confirmed by the Ministry of Manpower in September 2025.</p>
+<p>Total annual professional fees for a minimal Bali villa PT PMA run approximately <strong>USD 3,400 to 6,200</strong> (IDR 56 million to 100 million), covering monthly accounting and tax compliance, the annual CIT return, quarterly LKPM filings, and a virtual office address. This excludes notary fees for the new MOLHR annual report and costs for any corporate changes. These are general cost ranges, not financial advice; actual fees vary by provider and service scope.</p>`,
+    venues: [],
+    faq: [
+      {
+        question:
+          "Is villa rental income included in the annual corporate tax return for a PT PMA?",
+        answer:
+          "No. Rental income from land and buildings is a final tax item under PPh Article 4(2), taxed at 10% of gross receipts. Because it is final, it is excluded entirely from the annual corporate income tax (CIT) calculation. A villa-only company may show zero additional CIT due on the annual SPT Tahunan Badan, but the return must still be filed by April 30 each year.",
+      },
+      {
+        question:
+          "What is the new MOLHR annual report obligation for PT PMAs introduced in 2025?",
+        answer:
+          "Permenkum No. 49/2025, effective December 2025, requires PT PMAs to hold a General Meeting of Shareholders within 6 months of year-end and file the result through the SABH (AHU) portal within 30 days. Companies that do not file by December 31, 2026 for FY2025 will have SABH access blocked from January 2, 2027. SABH access is required for any corporate change, including share transfers and director appointments.",
+      },
+      {
+        question:
+          "How often must a PT PMA in Bali file LKPM investment reports?",
+        answer:
+          "PT PMAs are classified as large-scale investors under BKPM rules regardless of actual investment size, so quarterly rather than semi-annual filings apply. Under BKPM Regulation 5/2025, deadlines are April 15 (Q1), July 15 (Q2), October 15 (Q3), and January 15 (Q4). Reports must be filed even in zero-revenue quarters and only count as filed once the regional investment office approves them.",
+      },
+      {
+        question:
+          "Must a foreign director of a PT PMA in Bali enroll in Indonesian social security?",
+        answer:
+          "Yes, if they work in Indonesia for 6 or more months per year. Such directors must personally enroll in both BPJS Ketenagakerjaan and BPJS Kesehatan. The Ministry of Manpower confirmed this obligation publicly in September 2025, noting it applies to directors whose shares are valued below IDR 10 billion.",
+      },
+    ],
+    publishedAt: "2026-11-30",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/pt-pma-compliance-tax-deadline-desk.webp",
+    gallery: [
+      {
+        url: "/blog/pt-pma-compliance-bank-indonesia-building.webp",
+        alt: "The Bank Indonesia building in Bandung, representing the Indonesian regulatory framework that governs PT PMA companies holding Bali villas",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/38222140/",
+      },
+      {
+        url: "/blog/pt-pma-compliance-checklist-notebook.webp",
+        alt: "An open notebook with a compliance checklist and sticky notes on a desk, representing the multiple annual obligations a PT PMA must track in Indonesia",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/33266805/",
+      },
+    ],
+    citations: [
+      {
+        label:
+          "pajak.go.id - Directorate General of Taxes (DGT): official Indonesian tax authority portal covering PPh Article 4(2) rental income tax, Article 26 dividend withholding, and annual SPT filing obligations. Tier 1: official Indonesian government source.",
+        url: "https://pajak.go.id",
+      },
+      {
+        label:
+          "PwC Tax Summaries - Indonesia Withholding Taxes: confirms the 10% final withholding rate on gross rental receipts from land and buildings, monthly payment deadlines, and penalty rates for late filing. Tier 2: authoritative international tax reference.",
+        url: "https://taxsummaries.pwc.com/indonesia/corporate/withholding-taxes",
+      },
+      {
+        label:
+          "ASEAN Briefing - Company Tax Reporting Indonesia: covers the SPT Tahunan Badan deadline (April 30), 22% CIT rate, and the distinction between final and non-final income tax treatment. Tier 2: established regional business advisory publication.",
+        url: "https://www.aseanbriefing.com/doing-business-guide/indonesia/taxation-and-accounting/company-tax-reporting-indonesia",
+      },
+      {
+        label:
+          "Makarim & Taira S. - New AGMS Reporting Obligations under Permenkum 49/2025: analysis of the mandatory annual report and SABH filing requirement for all PT and PT PMA companies, including the January 2, 2027 blocking sanction. Tier 2: established Indonesian law firm.",
+        url: "https://www.makarim.com/news/new-annual-general-meeting-of-shareholders-reporting-obligations-what-businesses-need-to-know",
+      },
+      {
+        label:
+          "Emerhub - LKPM Report Guide: explains PT PMA large-scale investor classification, quarterly filing deadlines under BKPM Regulation 5/2025, nil-report obligations, and the approval-required status for filings to count. Tier 2: established Indonesia company-setup advisory.",
+        url: "https://emerhub.com/indonesia/lkpm-report/",
+      },
+      {
+        label:
+          "ASEAN Briefing - BPJS Compliance for Foreign Employers: covers employer contribution rates for BPJS Ketenagakerjaan (approximately 6.46% combined) and BPJS Kesehatan (4%, capped), and the 6-month residency threshold triggering foreign director enrollment. Tier 2: established regional business advisory publication.",
+        url: "https://www.aseanbriefing.com/news/indonesia-bpjs-compliance-for-foreign-employers-costs-hiring-impact-and-registration-requirements/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
