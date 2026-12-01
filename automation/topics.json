@@ -3089,7 +3089,7 @@
     },
     {
       "id": "bali-pt-pma-annual-compliance",
-      "status": "drafting",
+      "status": "published",
       "priority": 122,
       "theme": "foreign-ownership",
       "atpType": "what",
@@ -3109,8 +3109,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-01",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/190"
     },
     {
       "id": "bali-villa-amenities-rental-yield-impact",
