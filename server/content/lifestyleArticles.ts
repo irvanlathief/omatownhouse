@@ -8508,4 +8508,85 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "pt-pma-annual-compliance-indonesia-bali",
+    title: "PT PMA Annual Compliance in Indonesia: What Owners Must Do",
+    category: "investment",
+    imageUrl: "/blog/pt-pma-annual-compliance-report-review.webp",
+    sortOrder: 132,
+    metaDescription:
+      "A PT PMA in Bali must file monthly tax returns, quarterly LKPM reports, and an annual corporate tax return. Here is what foreign investors need to know.",
+    body: `<p>A PT PMA in Indonesia has four recurring compliance tracks that run on different schedules: monthly tax returns, quarterly LKPM investment activity reports filed through Indonesia's OSS portal, an annual corporate tax return due by April 30, and an annual general meeting that must be held by June 30 for December year-end companies. This post is a general information summary and not legal or financial advice.</p>
+<p>The corporate income tax rate for a PT PMA is 22%, confirmed by the <a href="https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-indonesiahighlights-2026.pdf" data-external="true">Deloitte Indonesia Tax Highlights 2026</a>. Each month the company must file installment payments toward that rate (PPh 25), employee withholding returns (PPh 21), and service-fee withholding returns (PPh 23). If the company is VAT-registered it also files monthly PPN returns. These are due regardless of activity. The annual SPT Tahunan Badan consolidates the year and settles any balance; it is due by April 30 for a December 31 year-end. Financial statements must accompany it, and a PT PMA with total assets or annual revenue above IDR 50 billion needs those statements audited by a registered Indonesian public accountant.</p>
+<p>LKPM reporting runs quarterly. Each report covers the previous quarter's capital realization, employment figures, and investment activity, and is filed through the <a href="https://oss.go.id" data-external="true">OSS portal</a>. Deadlines fall within the first two weeks of April, July, October, and January. Even a property-holding PT PMA with no rental activity in a quarter must file a nil report. Skipping reports leads to escalating written warnings (SP1, SP2, SP3) and can result in suspension of the company's NIB (business registration number), which halts its right to operate.</p>
+<p>The annual general meeting (RUPS) must approve the prior year financial statements and must be held by June 30. Under Permenkum No. 49/2025, the notarial deed from that meeting must be submitted to the Ministry of Law via AHU Online within 30 days. For most foreign-owned property holding companies these administrative steps are handled by a local accounting or legal firm. Third-party compliance packages for a property-holding PT PMA typically run from USD 4,000 to USD 5,000 per year, covering monthly filings, quarterly LKPM reports, the annual return, and corporate secretarial work. Actual costs vary by adviser and company activity. This is not financial advice; get specific quotes from licensed Indonesian professionals before committing to a structure.</p>`,
+    venues: [],
+    faq: [
+      {
+        question:
+          "What LKPM reports does a Bali PT PMA need to file each year?",
+        answer:
+          "A PT PMA must file four quarterly LKPM (Investment Activity Reports) via the OSS portal. The Q1 report is due by mid-April, Q2 by mid-July, Q3 by mid-October, and Q4 by mid-January. The report covers capital realization, employment, and investment progress. Zero-activity quarters still require a nil submission. Missing reports leads to written warnings and can result in NIB suspension, which halts the company's right to operate.",
+      },
+      {
+        question:
+          "What is the annual corporate income tax rate for a PT PMA in Indonesia?",
+        answer:
+          "The standard corporate income tax rate in Indonesia is 22% as of 2026. The annual tax return (SPT Tahunan Badan) is due by April 30 for December year-end companies, reconciling monthly installment payments made throughout the year. A PT PMA with total assets or annual revenue above IDR 50 billion must also have its financial statements audited by a licensed Indonesian public accountant.",
+      },
+      {
+        question:
+          "What happens if a PT PMA misses its Indonesian compliance deadlines?",
+        answer:
+          "Missing LKPM reporting deadlines triggers escalating administrative warnings from BKPM: a first written warning (SP1), then a second (SP2), and then a third (SP3) that can result in suspension of the NIB (business registration number), which halts the company's right to operate. Late or missing annual tax returns incur financial penalties and interest under Indonesia's General Taxation Law.",
+      },
+      {
+        question:
+          "How much does it cost per year to keep a PT PMA in good standing in Indonesia?",
+        answer:
+          "Third-party compliance packages from Indonesian company management firms typically run from USD 4,000 to USD 5,000 per year for a property-holding PT PMA, covering monthly tax filings, quarterly LKPM submissions, the annual corporate tax return, and corporate secretarial services. Costs rise if the company is VAT-registered, has employees, or needs a formal audit. This is a general range and not financial advice.",
+      },
+    ],
+    publishedAt: "2026-12-01",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/pt-pma-annual-compliance-report-review.webp",
+    gallery: [
+      {
+        url: "/blog/pt-pma-tax-filing-deadline-calendar.webp",
+        alt: "A tax return form with an April calendar in the background, illustrating annual filing deadlines - for a PT PMA in Indonesia the annual corporate tax return (SPT Tahunan Badan) is due by April 30",
+        credit: "Pexels / Nataliya Vaitkevich",
+        sourceUrl: "https://www.pexels.com/photo/6863529/",
+      },
+      {
+        url: "/blog/pt-pma-annual-general-meeting-boardroom.webp",
+        alt: "An empty corporate boardroom with leather chairs and a presentation screen, representing the annual general meeting (RUPS) that a PT PMA must hold by June 30 each year in Indonesia",
+        credit: "Pexels / Leandro Alamino",
+        sourceUrl: "https://www.pexels.com/photo/3906592/",
+      },
+    ],
+    citations: [
+      {
+        label:
+          "Deloitte Indonesia Tax Highlights 2026: confirms the 22% standard corporate income tax (CIT) rate applicable to PT PMA entities in Indonesia, plus the April 30 annual return deadline and monthly tax filing obligations. Tier 2: Big Four accounting firm with dedicated Indonesia tax practice.",
+        url: "https://www.deloitte.com/content/dam/assets-shared/docs/services/tax/2026/dttl-tax-indonesiahighlights-2026.pdf",
+      },
+      {
+        label:
+          "Forvis Mazars Indonesia Tax FAQ 2026: covers monthly and annual corporate tax obligations for PT PMA companies in Indonesia, including SPT Tahunan Badan deadlines and VAT registration thresholds. Tier 2: established international accounting and advisory firm with Indonesia practice.",
+        url: "https://www.forvismazars.com/id/en/services/tax/indonesia-tax-faq-2026",
+      },
+      {
+        label:
+          "Cekindo - LKPM Reporting Guide: explains quarterly LKPM reporting obligations for PT PMA companies via the OSS portal, including deadline windows, required report contents, and the penalty escalation for non-filing. Tier 2: established Indonesia company formation and compliance firm.",
+        url: "https://www.cekindo.com/blog/lkpm-reporting",
+      },
+      {
+        label:
+          "Forvis Mazars Foreign Investment FAQ 2026: covers PT PMA setup requirements and ongoing compliance including annual reporting to BKPM/OSS and financial statement obligations. Tier 2: established international accounting and advisory firm with Indonesia practice.",
+        url: "https://www.forvismazars.com/id/en/services/outsourcing/foreign-investment-in-indonesia-faq-2026",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
