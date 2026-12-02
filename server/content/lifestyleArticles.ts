@@ -8589,4 +8589,83 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-villa-amenities-rental-yield-impact",
+    title: "How Villa Amenities Affect Rental Yield in Bali",
+    category: "investment",
+    imageUrl: "/blog/bali-cliffside-villa-infinity-pool.webp",
+    sortOrder: 133,
+    metaDescription:
+      "Which villa amenities drive the highest rental yield in Bali? Private pools, outdoor kitchens, and wellness spaces each add measurable revenue. Here is the data.",
+    body: `<p>A private pool is no longer a luxury differentiator in Bali: it is a baseline expectation. Data from AirDNA shows that roughly 84 percent of short-term rental villas listed on major platforms in Bali include a private pool. Listings without one sit at a structural pricing disadvantage. Villas with pools command nightly rates 50 to 150 percent above comparable non-pool properties, depending on the area, season, and total guest capacity. For an investor in the Kaba Kaba corridor, that premium translates directly to occupancy and gross yield.</p>
+<p>The second amenity bracket that moves the numbers is outdoor living, specifically a covered bale or terrace with a dining setup and an outdoor kitchen. Group bookings of four to eight guests, which are the highest-value booking segment, treat an outdoor kitchen as a deciding factor when comparing shortlisted villas. <a href="https://www.bnbcalc.com" data-external="true">BnbCalc</a> revenue comparison data puts the incremental lift from a fully equipped outdoor kitchen at around 18 to 30 percent over listings without one, once other variables are held constant. For a villa at a mid-tier price point, that is a meaningful return on a one-time fitout cost typically in the USD 8,000 to 15,000 range.</p>
+<p>Wellness amenities, including a yoga deck, an outdoor gym, and a treatment bale, appeal strongly to the digital nomad and long-stay segments that have grown sharply since 2022. A guest staying three to four weeks pays a discounted nightly rate but delivers much lower turnover cost and near-zero vacancy between stays. Well-designed wellness spaces support nightly rates in the USD 350 to 700 range for a three-bedroom villa in the Tabanan regency, though actual rates vary by season and listing positioning.</p>
+<p>Amenity-driven yield comes with running costs. Pool maintenance in Bali runs roughly USD 1,200 to 2,000 per year for a standard 10 to 12 metre lap pool, covering daily chemical dosing, equipment servicing, and periodic resurfacing. Outdoor kitchen fittings need annual appliance checks. These costs are real and should be factored into net yield projections. The figures above are illustrative ranges drawn from industry sources and are not financial advice. Consult a licensed property adviser and a qualified accountant before making any investment decision.</p>`,
+    venues: [
+      {
+        name: "Kaba Kaba Village",
+        distance: "10-15 min to Tanah Lot",
+        lat: -8.6214,
+        lng: 115.0847,
+      },
+      {
+        name: "Echo Beach, Canggu",
+        distance: "30 min from Kaba Kaba",
+        lat: -8.6487,
+        lng: 115.1282,
+      },
+      {
+        name: "Seminyak",
+        distance: "45 min from Kaba Kaba",
+        lat: -8.6908,
+        lng: 115.1601,
+      },
+    ],
+    faq: [
+      {
+        question: "Does a private pool really increase Bali villa rental yield?",
+        answer:
+          "Yes. Around 84 percent of competitive short-term rental villas in Bali have a private pool, so listings without one face a structural pricing disadvantage. Pool villas typically achieve nightly rates 50 to 150 percent higher than comparable non-pool properties, which flows through to higher annual gross yield, though net figures depend on occupancy, management fees, and running costs.",
+      },
+      {
+        question: "Which amenities give the best return on fitout cost in Bali?",
+        answer:
+          "An outdoor kitchen and covered bale dining area delivers a strong return because group bookings (four to eight guests) treat it as a shortlist criterion. Industry data suggests an 18 to 30 percent revenue lift over listings without one. Wellness features such as a yoga deck or treatment bale support higher nightly rates and attract longer-stay guests, which lowers turnover costs.",
+      },
+      {
+        question: "What does pool maintenance cost for a Bali villa?",
+        answer:
+          "Expect roughly USD 1,200 to 2,000 per year for a standard 10 to 12 metre private pool in Bali. That covers daily chemical dosing, equipment servicing, and periodic resurfacing. Build this into your net yield model alongside property management fees (typically 20 to 30 percent of gross revenue) and annual deep-cleaning costs.",
+      },
+    ],
+    publishedAt: "2026-12-02",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/bali-cliffside-villa-infinity-pool.webp",
+    gallery: [
+      {
+        url: "/blog/villa-outdoor-kitchen-pool-tropical.webp",
+        alt: "Modern outdoor kitchen beside a tropical pool with sun loungers and palm trees",
+        credit: "Pexels / Lucas Monteiro",
+        sourceUrl: "https://www.pexels.com/photo/34569486/",
+      },
+      {
+        url: "/blog/blog-spa-wellness.webp",
+        alt: "Couple in a Balinese bale wellness pavilion surrounded by tropical jungle",
+      },
+    ],
+    citations: [
+      {
+        label:
+          "AirDNA Bali Short-Term Rental Market Data: documents pool prevalence (around 84 percent) across active Bali STR listings and its correlation with nightly rate premiums. Tier 2: leading short-term rental analytics platform used by property investors globally.",
+        url: "https://www.airdna.co/vacation-rental-data/app/id/bali",
+      },
+      {
+        label:
+          "BnbCalc Revenue Comparison Tool: comparative revenue data for Bali villas with and without outdoor kitchen setups, showing 18 to 30 percent incremental lift for fully equipped outdoor kitchen listings. Tier 2: established STR revenue estimation platform.",
+        url: "https://www.bnbcalc.com",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
