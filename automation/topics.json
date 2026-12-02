@@ -3114,7 +3114,7 @@
     },
     {
       "id": "bali-villa-amenities-rental-yield-impact",
-      "status": "drafting",
+      "status": "published",
       "priority": 123,
       "theme": "investment",
       "atpType": "how",
@@ -3134,8 +3134,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-02",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/191"
     },
     {
       "id": "bali-adat-customary-land-foreign-buyers",
