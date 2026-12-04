@@ -8664,4 +8664,75 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-adat-customary-land-foreign-buyers",
+    title: "Adat Land in Bali: What Foreign Buyers Must Understand",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 134,
+    metaDescription:
+      "Adat customary land in Bali carries village claims a standard BPN title search will not reveal. Here is what foreign buyers need to check before signing.",
+    body: `<p>Adat customary land, known as tanah adat in Indonesia, is land governed partly by traditional Balinese village law rather than the national title registry alone. It is one of the most significant due diligence risks a foreign buyer can overlook, because a clean SHM land certificate from the national registry does not guarantee the land is free of community claims.</p>
+<p>Three categories of adat land appear most often in Bali transactions. Tanah ayahan desa is land tied to customary village obligations, originally granted to a family in exchange for duties to the desa (village) community. Tanah laba pura is temple endowment land administered by a Balinese Hindu pura for religious purposes and cannot legally be sold. Tanah karang desa covers settlement land that the desa adat considers communal. Each category can be leased in practice, but the banjar and desa adat retain authority over use and transfer, alongside the registered titleholder.</p>
+<p>Under Indonesia's Basic Agrarian Law (UUPA, Law No. 5 of 1960), adat rights are formally recognized alongside the national land registration system under Article 3. This legal pluralism means a plot can carry both a registered title and unregistered customary claims. For a foreign buyer, the gap matters most when a landowner wants to sign a 25-year leasehold but the village asserts the land cannot be transferred without community consent, or when a developer sells an off-plan villa on land where temple or village obligations attach.</p>
+<p>Checking for adat status requires two steps beyond the standard BPN title search. First, verify the land certificate directly at the local Ministry of ATR/BPN office or use Indonesia's GISTARU mapping portal to confirm zone and registration status. Second, ask an independent notary (PPAT) or property lawyer to visit the banjar and desa adat records. Adat obligations are recorded in village registers, not national maps, so a BPN search alone will miss them. If the village head or banjar leadership cannot confirm the land is free of communal obligations, treat any lease as carrying higher risk.</p>
+<p>A developer building on adat land should provide written confirmation from the desa adat alongside a clean BPN title search. If either document is missing, raise it with your PPAT notary before paying any deposit. This article is a general information guide and not legal advice; consult a licensed Indonesian property lawyer before transacting on adat land in Bali.</p>`,
+    venues: [],
+    faq: [
+      {
+        question:
+          "What is the difference between registered (SHM) land and adat land in Bali?",
+        answer:
+          "SHM (Sertifikat Hak Milik) is fully registered freehold title under the national land registry, held exclusively by Indonesian citizens. Adat land falls partly under customary village authority even where a formal certificate exists. The certificate shows who the state recognizes as titleholder; it does not necessarily reflect the village community's rights over how the land can be used or transferred. Both can co-exist on the same plot under Indonesia's legal framework.",
+      },
+      {
+        question:
+          "Can a foreigner safely buy a leasehold on adat land in Bali?",
+        answer:
+          "It depends on the category of adat land and whether the desa adat and banjar confirm that a leasehold is permitted. Tanah laba pura (temple land) legally cannot be sold or transferred at all. Tanah ayahan desa carries the highest transfer restrictions among the remaining categories. A foreign buyer who proceeds on adat land without written village clearance risks the community or future landowners disputing the transaction. Independent legal advice from a licensed Indonesian property lawyer is essential before signing.",
+      },
+      {
+        question:
+          "How do I check if a Bali plot has adat land claims before buying?",
+        answer:
+          "Start with a formal title verification at the local Ministry of ATR/BPN office and use the GISTARU mapping tool to check zone and registration status. Then commission an independent PPAT notary or property lawyer to check the banjar and desa adat village records. Adat obligations are not on the national map; they appear only in village registers. If neither the BPN search nor the village confirms the land is free of communal claims, do not proceed without further legal advice.",
+      },
+    ],
+    publishedAt: "2026-12-04",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/bali-traditional-village-adat-desa-aerial.webp",
+    gallery: [
+      {
+        url: "/blog/bali-rice-terraces-village-complex-aerial.webp",
+        alt: "Aerial view of a traditional Balinese village complex surrounded by terraced rice fields in Selat, Bali, illustrating the communal landscape in which adat customary land obligations arise",
+        credit: "Pexels / Agung Pandit Wiguna",
+        sourceUrl: "https://www.pexels.com/photo/17716409/",
+      },
+      {
+        url: "/blog/indonesia-property-document-signing-desk.webp",
+        alt: "A person signing a property document at a desk, representing the due diligence checks a foreign buyer must carry out when dealing with adat land in Bali",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/",
+      },
+    ],
+    citations: [
+      {
+        label:
+          "Indonesian Basic Agrarian Law (UUPA), Law No. 5 of 1960 - Article 3 formally recognizes adat (customary) land rights alongside the national registration system; Article 42 limits foreigners to Hak Pakai (use rights) and Hak Sewa (lease rights) only. Tier 1: Indonesian national legislation.",
+        url: "https://www.atrbpn.go.id/",
+      },
+      {
+        label:
+          "Ministry of ATR/BPN - GISTARU National Land Mapping Portal: official Indonesian government tool for checking land zone, registration status, and certificate information across all regencies, including Tabanan and Bali. Tier 1: Indonesian government land authority.",
+        url: "http://gistaru.atrbpn.go.id/",
+      },
+      {
+        label:
+          "Emerhub - Land Ownership in Bali: covers foreign ownership structures including the distinction between nationally registered and customary adat land, Hak Pakai, and the PT PMA route for investment-grade property. Tier 2: established Indonesia company formation and legal compliance firm.",
+        url: "https://emerhub.com/bali/land-ownership-in-bali/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
