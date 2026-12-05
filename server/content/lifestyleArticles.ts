@@ -8664,4 +8664,80 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-adat-customary-land-foreign-buyers",
+    title: "Adat Land in Bali: What Foreign Buyers Must Understand",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 134,
+    metaDescription:
+      "Adat customary land in Bali carries community rights not shown on a BPN certificate. Learn what tanah adat means for foreign buyers and how to check before you sign.",
+    body: `<p>Adat land (tanah adat) is land held under traditional Balinese customary law rather than the state land registry. When a family or community manages land through the desa adat (customary village), the banjar (community association), or a pura (temple), that plot may carry claims and obligations that do not appear on a BPN land certificate, and in some cases carries no registered certificate at all. For a foreign buyer signing a leasehold, this distinction is one of the most important to understand before paying any deposit.</p>
+<p>Indonesian land rights are governed by the Basic Agrarian Law (Law No. 5 of 1960, known as the UUPA). Article 3 recognizes customary rights but limits them where they conflict with the national interest. Article 26(2) is more directly relevant to foreign buyers: any arrangement designed to circumvent foreign ownership restrictions voids the transaction, and the land reverts to the state. If the person who signed your lease had no legal authority to do so because the land belongs to the community, the transaction is at risk regardless of what the signed paper says.</p>
+<p>The practical risks come in three forms. First, a banjar or village may assert that a family member had no authority to lease communal or temple land, even years after signing. Second, adat land often carries ongoing obligations such as temple upkeep fees or tanah ayahan desa duties that transfer with the occupancy and are invisible on a standard BPN title check. Third, unregistered adat land, documented only by legacy records such as a Girik or Letter C, is more vulnerable to certificate fraud and double-registration disputes.</p>
+<p>Before signing, verify the certificate number directly at the BPN land office or through the Sentuh Tanahku portal. Ask your PPAT notary to run a banjar and desa adat check confirming no community consent is outstanding. If the plot carries only a Girik or village record, do not proceed until it has been converted to a fully registered title. Use an independent lawyer who is not affiliated with the developer or the seller. Established Bali legal advisers such as <a href="https://emerhub.com/bali/property-due-diligence-in-bali/" data-external="true">Emerhub</a> and <a href="https://ilaglobalconsulting.com/how-to-buy-property-in-bali/" data-external="true">ILA Global Consulting</a> provide due diligence services that include this adat land check as a standard step.</p>`,
+    venues: [],
+    faq: [
+      {
+        question:
+          "What is the difference between registered SHM land and adat land in Bali?",
+        answer:
+          "SHM (Sertifikat Hak Milik) is a formally registered individual freehold title held in the national BPN land registry. Adat land is held under customary Balinese law, managed by a desa adat, banjar, or temple, and may have no registered BPN certificate or only a legacy document such as a Girik or Letter C. SHM land gives clear, enforceable ownership; adat land may carry community rights, obligations, and disputes that are not visible on paper.",
+      },
+      {
+        question:
+          "Can a foreigner safely lease a plot of adat land in Bali?",
+        answer:
+          "It is possible but carries significant risk without proper checks. If the landowner had no legal authority to lease because the land is communally held, the lease agreement may be unenforceable. Under Article 26(2) of Indonesia's Basic Agrarian Law, arrangements designed to circumvent ownership rules can result in the land reverting to the state. A PPAT notary check plus an independent banjar and desa adat search is essential before committing funds.",
+      },
+      {
+        question:
+          "How do I check if a Bali plot has adat land claims before buying?",
+        answer:
+          "Start by verifying the land certificate number at the BPN land office or via the Sentuh Tanahku portal to confirm it is registered and uncontested. Then ask your PPAT notary to conduct a banjar and desa adat search to identify any community consent requirements or customary obligations attached to the plot. If the plot has no registered BPN title, insist on full conversion to a registered SHM or HGB certificate before signing or paying any deposit.",
+      },
+      {
+        question:
+          "What is a Girik and why is it risky for a Bali property buyer?",
+        answer:
+          "A Girik is a legacy village land tax record from the colonial era. It documents land use and tax payment but is not a formal ownership certificate. Land held only under a Girik has not been officially registered with BPN, making it more vulnerable to competing claims, boundary disputes, and certificate fraud. Sellers sometimes present a Girik as evidence of ownership, but it does not carry the same legal protection as a registered BPN title.",
+      },
+    ],
+    publishedAt: "2026-12-05",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/bali-pura-temple-gate-adat-land.webp",
+    gallery: [
+      {
+        url: "/blog/bali-temple-gates-agung-customary-land.webp",
+        alt: "Balinese split temple gates (candi bentar) decorated with ceremonial offerings with Mount Agung visible in the distance, illustrating the deep connection between Bali's temples, desa adat communities, and the customary land rights that can affect foreign property buyers",
+        credit: "Pexels / SHVETS production",
+        sourceUrl: "https://www.pexels.com/photo/7565600/",
+      },
+      {
+        url: "/blog/bali-land-document-due-diligence-review.webp",
+        alt: "Two professionals reviewing legal documents at a desk with a scales-of-justice figurine, representing the importance of independent legal due diligence when checking adat land claims and BPN certificate validity in Bali property transactions",
+        credit: "Pexels / Pavel Danilyuk",
+        sourceUrl: "https://www.pexels.com/photo/8152745/",
+      },
+    ],
+    citations: [
+      {
+        label:
+          "Emerhub - Property Due Diligence in Bali: covers the BPN certificate verification process, the role of a PPAT notary, and the specific checks required when land history includes customary or communal claims. Tier 2: established Bali legal and company-setup advisory firm.",
+        url: "https://emerhub.com/bali/property-due-diligence-in-bali/",
+      },
+      {
+        label:
+          "ILA Global Consulting - How to Buy Property in Bali: explains the full purchase process including adat land risks, the difference between registered titles and legacy Girik documents, and what an independent lawyer should check. Tier 2: established Bali foreign investment legal adviser.",
+        url: "https://ilaglobalconsulting.com/how-to-buy-property-in-bali/",
+      },
+      {
+        label:
+          "Indonesia Basic Agrarian Law (UUPA), Law No. 5 of 1960, Art. 3 and Art. 26(2): the foundational legislation governing customary land rights in Indonesia and the prohibition on arrangements that circumvent foreign ownership restrictions. Tier 1: Indonesian national law.",
+        url: "https://www.bpn.go.id/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
