@@ -3139,7 +3139,7 @@
     },
     {
       "id": "bali-adat-customary-land-foreign-buyers",
-      "status": "pending",
+      "status": "published",
       "priority": 124,
       "theme": "foreign-ownership",
       "atpType": "what",
@@ -3159,8 +3159,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-04",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/192"
     }
   ]
 }
