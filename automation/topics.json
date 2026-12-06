@@ -3164,7 +3164,7 @@
     },
     {
       "id": "bali-vs-italy-property-investment",
-      "status": "drafting",
+      "status": "published",
       "priority": 125,
       "theme": "investment",
       "atpType": "vs",
@@ -3184,8 +3184,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-06",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/127"
     },
     {
       "id": "self-directed-ira-bali-property-us-investors",
