@@ -3161,6 +3161,231 @@
       "suggestedVenues": [],
       "publishedAt": "2026-12-04",
       "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/192"
+    },
+    {
+      "id": "bali-vs-italy-property-investment",
+      "status": "published",
+      "priority": 125,
+      "theme": "investment",
+      "atpType": "vs",
+      "primaryQuestion": "Bali vs Italy for foreign property investors: how do they compare?",
+      "targetKeywords": [
+        "Bali vs Italy property investment",
+        "Bali or Italy for investment",
+        "Italy vs Bali rental yield foreigners"
+      ],
+      "relatedQuestions": [
+        "Can foreigners own freehold property in Italy more easily than in Bali?",
+        "Are Bali or Italian coastal rental yields higher for holiday villas?",
+        "How do taxes and purchase costs compare for foreign owners in Italy vs Bali?"
+      ],
+      "proposedSlug": "bali-vs-italy-property-investment",
+      "proposedTitle": "Bali vs Italy Property for Foreign Investors",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": "2026-12-06",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/127"
+    },
+    {
+      "id": "self-directed-ira-bali-property-us-investors",
+      "status": "pending",
+      "priority": 126,
+      "theme": "investment",
+      "atpType": "can",
+      "primaryQuestion": "Can a US investor use a self-directed IRA or Solo 401(k) to buy Bali property?",
+      "targetKeywords": [
+        "self-directed IRA Bali property",
+        "Solo 401k international real estate",
+        "US retirement account overseas property"
+      ],
+      "relatedQuestions": [
+        "What IRS rules apply when a self-directed IRA holds foreign real estate like a Bali villa?",
+        "What is UBIT and how does it affect a US retirement account holding a Bali rental property?",
+        "What custody and compliance steps are required to hold a Bali property inside a self-directed IRA?"
+      ],
+      "proposedSlug": "self-directed-ira-bali-property-us-investors",
+      "proposedTitle": "Can a US Self-Directed IRA Buy Bali Property?",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "negotiate-off-plan-price-bali",
+      "status": "pending",
+      "priority": 127,
+      "theme": "off-plan",
+      "atpType": "how",
+      "primaryQuestion": "How do you negotiate the price when buying off-plan in Bali?",
+      "targetKeywords": [
+        "negotiate Bali off-plan price",
+        "Bali villa price negotiation tips",
+        "off-plan discount Bali developer"
+      ],
+      "relatedQuestions": [
+        "How much discount can you realistically get on a Bali off-plan villa launch price?",
+        "What negotiation points beyond price should a foreign buyer push for in a Bali off-plan contract?",
+        "When in the sales cycle is a Bali developer most willing to negotiate?"
+      ],
+      "proposedSlug": "negotiate-off-plan-price-bali-villa",
+      "proposedTitle": "How to Negotiate Price When Buying Off-Plan in Bali",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-digital-nomad-e33g-visa-property-owner",
+      "status": "pending",
+      "priority": 128,
+      "theme": "lifestyle",
+      "atpType": "what",
+      "primaryQuestion": "What is the Bali digital nomad E33G visa and can a property owner use it to live there long-term?",
+      "targetKeywords": [
+        "Bali digital nomad visa E33G",
+        "Indonesia remote worker visa",
+        "live Bali digital nomad property owner"
+      ],
+      "relatedQuestions": [
+        "How long does the Indonesia E33G digital nomad visa last and can it be renewed?",
+        "Does holding an E33G visa allow a foreigner to earn rental income from a Bali villa?",
+        "How does the E33G visa compare to the Bali Second Home Visa for a property owner?"
+      ],
+      "proposedSlug": "bali-digital-nomad-e33g-visa-property-owner",
+      "proposedTitle": "Bali Digital Nomad E33G Visa: Can Property Owners Use It?",
+      "category": "lifestyle",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "seminyak-vs-uluwatu-property-investment",
+      "status": "pending",
+      "priority": 129,
+      "theme": "location",
+      "atpType": "vs",
+      "primaryQuestion": "Seminyak vs Uluwatu for Bali property investment: which is better for a foreign buyer in 2026?",
+      "targetKeywords": [
+        "Seminyak vs Uluwatu property investment",
+        "buy property Seminyak or Uluwatu Bali",
+        "Uluwatu rental yield vs Seminyak"
+      ],
+      "relatedQuestions": [
+        "Are Uluwatu or Seminyak rental yields higher for villas in 2026?",
+        "How do land prices in Seminyak compare to Uluwatu per are?",
+        "Which Bali area is growing faster, Seminyak or Uluwatu?"
+      ],
+      "proposedSlug": "seminyak-vs-uluwatu-property-investment-bali",
+      "proposedTitle": "Seminyak vs Uluwatu for Property Investment in Bali",
+      "category": "location",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-villa-seasonality-rental-income",
+      "status": "pending",
+      "priority": 130,
+      "theme": "investment",
+      "atpType": "how",
+      "primaryQuestion": "How does Bali tourism seasonality affect villa rental income and how should investors plan for it?",
+      "targetKeywords": [
+        "Bali villa seasonality rental income",
+        "Bali peak season rental revenue",
+        "Bali off-season villa occupancy"
+      ],
+      "relatedQuestions": [
+        "When is peak and low season for Bali villa rentals and by how much does income differ?",
+        "How should a Bali villa owner set pricing to maximise annual income across seasons?",
+        "What months see the highest occupancy for Bali short-term villa rentals?"
+      ],
+      "proposedSlug": "bali-villa-seasonality-rental-income-planning",
+      "proposedTitle": "Bali Villa Seasonality: Planning Rental Income Around Peak and Low Season",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "npwp-tax-number-foreign-bali-investor",
+      "status": "pending",
+      "priority": 131,
+      "theme": "tax",
+      "atpType": "what",
+      "primaryQuestion": "What is an Indonesian NPWP tax number and does a foreign Bali property investor need one?",
+      "targetKeywords": [
+        "NPWP Indonesia foreigners",
+        "Indonesian tax number foreign investor",
+        "NPWP Bali property owner"
+      ],
+      "relatedQuestions": [
+        "How does a foreign property owner register for an NPWP in Indonesia?",
+        "What tax obligations does holding an NPWP create for a foreign Bali investor?",
+        "Can a PT PMA hold an NPWP instead of the individual foreign shareholder?"
+      ],
+      "proposedSlug": "npwp-tax-number-foreign-bali-property-investor",
+      "proposedTitle": "NPWP Tax Registration for Foreign Bali Property Investors",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "resell-bali-off-plan-before-completion",
+      "status": "pending",
+      "priority": 132,
+      "theme": "off-plan",
+      "atpType": "can",
+      "primaryQuestion": "Can you resell a Bali off-plan villa before construction is completed?",
+      "targetKeywords": [
+        "resell Bali off-plan before completion",
+        "Bali off-plan contract assignment",
+        "flip Bali off-plan villa"
+      ],
+      "relatedQuestions": [
+        "What does assigning an off-plan contract in Bali involve legally?",
+        "Do Bali developers allow contract assignments and what fees apply?",
+        "How much profit can you make by flipping a Bali off-plan contract before handover?"
+      ],
+      "proposedSlug": "resell-bali-off-plan-villa-before-completion",
+      "proposedTitle": "Can You Resell a Bali Off-Plan Villa Before It Is Built?",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "rdtr-zoning-check-bali-land-buying",
+      "status": "pending",
+      "priority": 133,
+      "theme": "off-plan",
+      "atpType": "how",
+      "primaryQuestion": "How do you check the RDTR zoning of a Bali land plot before buying?",
+      "targetKeywords": [
+        "RDTR zoning check Bali land",
+        "Bali land use certificate SKRK",
+        "how to check Bali land zoning online"
+      ],
+      "relatedQuestions": [
+        "What is the difference between RTRW and RDTR zoning plans in Bali?",
+        "How do I obtain an SKRK land use certificate before buying a Bali plot?",
+        "Can a foreign buyer or their lawyer check Bali RDTR zoning without visiting the regency office?"
+      ],
+      "proposedSlug": "rdtr-zoning-check-bali-land-before-buying",
+      "proposedTitle": "How to Check Bali Land Zoning (RDTR) Before You Buy",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
     }
   ]
 }

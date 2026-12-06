@@ -8735,4 +8735,83 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-vs-italy-property-investment",
+    title: "Bali vs Italy Property for Foreign Investors",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 135,
+    metaDescription:
+      "Bali vs Italy property for foreign investors: freehold ownership, gross rental yields, purchase costs, annual taxes, and residency options compared side by side.",
+    body: `<p>Bali and Italy attract many of the same foreign buyers: warm climate, strong short-term rental demand, and enduring tourist appeal. The investment structure differs sharply. Italy gives foreigners full freehold title with no company vehicle required. Bali requires either a leasehold or a <a href="/blog/pt-pma-setup-bali-property">PT PMA</a> corporate structure. That is the first material difference a US or UAE buyer needs to understand.</p>
+<p>Purchase costs in Italy are substantially higher. Buying a second home as a non-resident adds roughly 9% to 15% to the agreed price: 9% registration tax on the cadastral value, 1% to 2.5% in notary fees, and 2% to 5% in agent commissions, per <a href="https://www.globalpropertyguide.com/europe/italy/Taxes-and-Costs" data-external="true">Global Property Guide</a>. Bali's total transaction cost sits closer to 2% to 5%, covering PPAT notary fees and legal review, plus a one-off PT PMA incorporation cost of roughly $3,000 to $5,000 if the company route is chosen.</p>
+<p>Gross rental yields in Bali's established markets run 8% to 12% in areas such as Canggu and Seminyak, with net returns of 4% to 7% after management fees, platform commissions, local tax, and maintenance. Italian coastal markets post lower headline numbers: Tuscany averages 4.7% to 4.9% gross, Sardinia 5.0% to 5.2% gross with net yields closer to 2% to 3%, and Sicily's smaller markets can reach 8.9% gross in select locations. Italy's pronounced short-let seasonality, with peak demand in July and August and very low occupancy through winter, limits annual utilization in most coastal areas.</p>
+<p>Annual holding costs also differ. Italy charges IMU, a municipal property tax on second homes, at rates set by each municipality between 0.86% and 1.06% of the calculated cadastral value every year, as confirmed by the <a href="https://taxing.it/rates-of-imu/" data-external="true">Italian IMU rate schedule</a>. Bali's annual land and building tax (PBB) is calculated on a government NJOP valuation that sits well below market price, so annual tax on a standard villa is typically a few hundred dollars.</p>
+<p>Rental income tax rates are comparable in headline terms but different in structure. Italy applies a 21% flat cedolare secca on residential rental income, rising to 26% from the second short-let property. Indonesia charges a 10% final tax on individual rental income from property. Neither country automatically eliminates the other's liability, so US and UAE investors should model both with a qualified accountant.</p>
+<p>Entry price favors Bali. A 2 to 3-bedroom villa in Italy's desired coastal areas typically starts above 300,000 euros. Off-plan units near Tabanan and Kaba Kaba in Bali start from roughly $150,000 to $350,000. Italy does not offer a property-linked investor visa; the program requires at minimum a 250,000 euro investment in a qualifying Italian company or startup. Bali's <a href="/blog/bali-visa-property-owner-investor">Second Home Visa</a> links to a financial deposit of 2 billion IDR (around $130,000) rather than a property purchase directly. These are market ranges and estimates; this is not financial advice. Consult a licensed adviser before committing to either market.</p>`,
+    venues: [],
+    faq: [
+      {
+        question:
+          "Can foreigners own freehold property in Italy more easily than in Bali?",
+        answer:
+          "Yes. Most foreign nationals, including US and UAE citizens, can buy freehold real estate in Italy directly in their own name under a reciprocity principle that is rarely a practical barrier. Bali does not permit foreigners to hold freehold (SHM) title directly. The options in Bali are a leasehold (typically 25 to 30 years, extendable) or buying through an Indonesian PT PMA foreign-investment company.",
+      },
+      {
+        question:
+          "Are Bali or Italian coastal rental yields higher for holiday villas?",
+        answer:
+          "Bali's established markets typically post higher gross yields: 8% to 12% gross in Canggu and Seminyak, versus 4.7% to 5.2% gross for Tuscany and Sardinia. Net yields are lower in both markets after management fees, tax, and maintenance, but Bali's net returns of 4% to 7% also tend to beat most Italian coastal regions. Italy's seasonality is more concentrated, with peak demand in July and August only. These are market ranges, not guaranteed returns.",
+      },
+      {
+        question:
+          "How do taxes and purchase costs compare for foreign owners in Italy vs Bali?",
+        answer:
+          "Purchase costs are higher in Italy: a non-resident second-home buyer typically pays 9% to 15% above the agreed price in registration tax, notary fees, and agent commissions. Bali's transaction costs run 2% to 5%. Annual holding taxes also favor Bali: Italy's IMU on second homes runs 0.86% to 1.06% of cadastral value each year, while Bali's annual land and building tax (PBB) on a typical villa is a few hundred dollars. Rental income tax is 21% flat in Italy and 10% final tax in Indonesia for individual investors.",
+      },
+    ],
+    publishedAt: "2026-12-06",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/italy-tuscany-villa-aerial-cypress.webp",
+    gallery: [
+      {
+        url: "/blog/italy-amalfi-coast-aerial-village-sea.webp",
+        alt: "Aerial view of an Amalfi Coast village with buildings clinging to steep terraced hillsides above the deep blue Tyrrhenian Sea, illustrating the dramatic coastal landscape that attracts foreign property investors to Italy",
+        credit: "Pexels / Mihaela Claudia Puscas",
+        sourceUrl:
+          "https://www.pexels.com/photo/aerial-shot-of-the-amalfi-coast-20814252/",
+      },
+      {
+        url: "/blog/italy-amalfi-coast-hillside-village.webp",
+        alt: "Pastel-coloured villas and hotels stacked on a steep Amalfi Coast hillside above terraced lemon gardens, the iconic Italian coastal property setting that foreign investors compare with Bali villa markets",
+        credit: "Pexels / Ethel Ambrogi",
+        sourceUrl:
+          "https://www.pexels.com/photo/scenic-hillside-view-of-coastal-italian-town-38838671/",
+      },
+    ],
+    citations: [
+      {
+        label:
+          "Global Property Guide - Italy Taxes and Costs: covers registration tax (imposta di registro) at 9% for second homes, notary fees, agent commissions, and the annual IMU second-home rate range. Tier 2: established international real estate research publication.",
+        url: "https://www.globalpropertyguide.com/europe/italy/Taxes-and-Costs",
+      },
+      {
+        label:
+          "Global Property Guide - Italy Rental Yields: gross yield data by property size and location, confirming Tuscany and Sardinia yield ranges for coastal holiday villas and the national average gross yield. Tier 2: established international real estate research publication.",
+        url: "https://www.globalpropertyguide.com/europe/italy/rental-yields",
+      },
+      {
+        label:
+          "Taxing.it - IMU Rates 2026: Italian municipal tax rate schedule for IMU on second and holiday homes, confirming the 0.86% to 1.06% municipal rate band applied to non-resident owners. Tier 2: Italian tax compliance resource.",
+        url: "https://taxing.it/rates-of-imu/",
+      },
+      {
+        label:
+          "Emerhub - Land Ownership in Bali: covers foreign ownership structures including leasehold, Hak Pakai, and the PT PMA route; confirms PT PMA setup cost range of $3,000 to $5,000 and annual compliance costs. Tier 2: established Indonesia legal and company-formation firm.",
+        url: "https://emerhub.com/bali/land-ownership-in-bali/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
