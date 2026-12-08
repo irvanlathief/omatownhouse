@@ -3161,6 +3161,256 @@
       "suggestedVenues": [],
       "publishedAt": "2026-12-04",
       "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/192"
+    },
+    {
+      "id": "indonesia-golden-visa-bali-property",
+      "status": "drafting",
+      "priority": 125,
+      "theme": "lifestyle",
+      "atpType": "what",
+      "primaryQuestion": "What is Indonesia's Golden Visa and can a Bali property purchase qualify?",
+      "targetKeywords": [
+        "Indonesia golden visa Bali property",
+        "golden visa Indonesia property investment",
+        "Indonesia second home visa vs golden visa"
+      ],
+      "relatedQuestions": [
+        "How does the Indonesia Golden Visa differ from the Bali Second Home Visa?",
+        "Does buying a leasehold villa in Bali qualify for the Indonesia Golden Visa?",
+        "How much does a foreign investor need to spend to get the Indonesia Golden Visa through property?"
+      ],
+      "proposedSlug": "indonesia-golden-visa-bali-property",
+      "proposedTitle": "Indonesia's Golden Visa: Can a Bali Property Purchase Qualify?",
+      "category": "lifestyle",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "sanur-vs-canggu-property-investment",
+      "status": "pending",
+      "priority": 126,
+      "theme": "location",
+      "atpType": "vs",
+      "primaryQuestion": "Sanur vs Canggu for property investment: which area suits a foreign buyer better?",
+      "targetKeywords": [
+        "Sanur vs Canggu property investment",
+        "buy property Sanur or Canggu Bali",
+        "Sanur rental yield vs Canggu"
+      ],
+      "relatedQuestions": [
+        "Are Sanur or Canggu rental yields higher for investment villas?",
+        "How do land prices in Sanur compare to Canggu?",
+        "Who are the typical renters in Sanur vs Canggu and how does that affect yield?"
+      ],
+      "proposedSlug": "sanur-vs-canggu-property-investment",
+      "proposedTitle": "Sanur vs Canggu for Property Investment in Bali",
+      "category": "location",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-villa-bedroom-count-investment-roi",
+      "status": "pending",
+      "priority": 127,
+      "theme": "investment",
+      "atpType": "how",
+      "primaryQuestion": "Should I buy a 1-bedroom, 2-bedroom, or 3-bedroom Bali villa for the best rental return?",
+      "targetKeywords": [
+        "Bali villa bedroom count investment ROI",
+        "best size villa Bali rental return",
+        "1 bed vs 2 bed vs 3 bed Bali villa"
+      ],
+      "relatedQuestions": [
+        "Which bedroom count gives the best nightly rate per bedroom in Bali?",
+        "Are smaller 1-bedroom Bali villas easier to fill than larger ones?",
+        "How does villa size affect construction cost and payback period in Bali?"
+      ],
+      "proposedSlug": "bali-villa-bedroom-count-investment-roi",
+      "proposedTitle": "1-Bedroom vs 2-Bedroom vs 3-Bedroom Bali Villa for Investment",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-off-plan-warranty-defect-liability",
+      "status": "pending",
+      "priority": 128,
+      "theme": "off-plan",
+      "atpType": "what",
+      "primaryQuestion": "What warranty and defect liability does a foreign buyer have after a Bali off-plan villa is handed over?",
+      "targetKeywords": [
+        "Bali off-plan villa warranty",
+        "defect liability Bali new build villa",
+        "PPJB warranty clause Bali"
+      ],
+      "relatedQuestions": [
+        "How long is the standard warranty period for a newly built Bali villa?",
+        "What structural defects is a Bali developer required to fix after handover?",
+        "What can a foreign buyer do if the developer refuses to honor the warranty on a Bali villa?"
+      ],
+      "proposedSlug": "bali-off-plan-villa-warranty-defect-liability",
+      "proposedTitle": "Bali Off-Plan Villa Warranty: What Buyers Are Entitled To",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-short-term-rental-regulation-2025",
+      "status": "pending",
+      "priority": 129,
+      "theme": "investment",
+      "atpType": "what",
+      "primaryQuestion": "What are the latest Bali regulations on short-term villa rentals and what do foreign owners need to know?",
+      "targetKeywords": [
+        "Bali short-term rental regulation 2025",
+        "Bali villa rental rules foreign owner",
+        "Bali Airbnb regulation crackdown"
+      ],
+      "relatedQuestions": [
+        "Has Bali tightened rules on unlicensed villa rentals in recent years?",
+        "What licenses does a foreign-owned Bali villa need to rent legally short-term?",
+        "What penalties apply if a Bali villa operates as a short-term rental without the correct permit?"
+      ],
+      "proposedSlug": "bali-short-term-rental-regulation-foreign-owners",
+      "proposedTitle": "Bali Short-Term Rental Regulations: What Foreign Owners Must Know",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "transfer-bali-villa-to-spouse-family-member",
+      "status": "pending",
+      "priority": 130,
+      "theme": "foreign-ownership",
+      "atpType": "how",
+      "primaryQuestion": "How do I transfer my Bali villa or PT PMA shares to a spouse or family member?",
+      "targetKeywords": [
+        "transfer Bali villa to spouse family",
+        "gift Bali property family member",
+        "PT PMA share transfer to spouse Indonesia"
+      ],
+      "relatedQuestions": [
+        "What tax applies when transferring a Bali leasehold to a family member?",
+        "Can a foreign spouse inherit or receive a Bali leasehold without paying transfer tax?",
+        "Is it easier to transfer PT PMA shares to family than to transfer a leasehold directly?"
+      ],
+      "proposedSlug": "transfer-bali-villa-to-spouse-family-member",
+      "proposedTitle": "Transferring a Bali Villa to a Spouse or Family Member",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-property-price-to-rent-ratio",
+      "status": "pending",
+      "priority": 131,
+      "theme": "investment",
+      "atpType": "what",
+      "primaryQuestion": "What is the price-to-rent ratio for a Bali villa and how does it compare to US and Dubai markets?",
+      "targetKeywords": [
+        "Bali villa price to rent ratio",
+        "Bali property gross yield vs US Dubai",
+        "Bali real estate investment comparison"
+      ],
+      "relatedQuestions": [
+        "How does Bali's villa price-to-rent ratio compare to Miami or Dubai?",
+        "Is a lower price-to-rent ratio in Bali a sign of better investment value?",
+        "What does a typical price-to-rent ratio look like for a 2-bedroom villa in Canggu vs Tabanan?"
+      ],
+      "proposedSlug": "bali-property-price-to-rent-ratio",
+      "proposedTitle": "Bali Property Price-to-Rent Ratio vs US and Dubai",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "jimbaran-vs-uluwatu-property-investment",
+      "status": "pending",
+      "priority": 132,
+      "theme": "location",
+      "atpType": "vs",
+      "primaryQuestion": "Jimbaran vs Uluwatu for property investment: which is better for a foreign buyer in Bali?",
+      "targetKeywords": [
+        "Jimbaran vs Uluwatu property investment",
+        "buy property Jimbaran or Uluwatu Bali",
+        "Uluwatu rental yield Jimbaran"
+      ],
+      "relatedQuestions": [
+        "Are Jimbaran or Uluwatu rental yields higher for villa investors?",
+        "How do land prices in Jimbaran compare to Uluwatu?",
+        "Which area has better infrastructure: Jimbaran or Uluwatu?"
+      ],
+      "proposedSlug": "jimbaran-vs-uluwatu-property-investment",
+      "proposedTitle": "Jimbaran vs Uluwatu for Property Investment in Bali",
+      "category": "location",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-property-crowdfunding-tokenization",
+      "status": "pending",
+      "priority": 133,
+      "theme": "investment",
+      "atpType": "can",
+      "primaryQuestion": "Can I invest in Bali property through crowdfunding or tokenized real estate platforms?",
+      "targetKeywords": [
+        "Bali property crowdfunding investment",
+        "tokenized Bali real estate foreigners",
+        "fractional Bali property online platform"
+      ],
+      "relatedQuestions": [
+        "What platforms offer fractional or crowdfunded Bali property investment?",
+        "Is tokenized Bali property ownership legal and recognized in Indonesia?",
+        "How do crowdfunded Bali villa returns compare to direct ownership yields?"
+      ],
+      "proposedSlug": "bali-property-crowdfunding-tokenization",
+      "proposedTitle": "Bali Property Crowdfunding and Tokenization: What Investors Need to Know",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-off-plan-international-payment-guide",
+      "status": "pending",
+      "priority": 134,
+      "theme": "off-plan",
+      "atpType": "how",
+      "primaryQuestion": "How do I make a large international payment for a Bali off-plan purchase safely from the US or UAE?",
+      "targetKeywords": [
+        "international wire transfer Bali property",
+        "pay Bali off-plan from US UAE",
+        "SWIFT wire Bali developer safe"
+      ],
+      "relatedQuestions": [
+        "What international payment methods do Bali developers accept for off-plan purchases?",
+        "How do I protect a large wire transfer to a Bali developer from fraud?",
+        "Are there currency conversion costs I should budget when paying for Bali off-plan from the US or UAE?"
+      ],
+      "proposedSlug": "bali-off-plan-international-payment-guide",
+      "proposedTitle": "How to Pay for a Bali Off-Plan Villa from the US or UAE",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
     }
   ]
 }

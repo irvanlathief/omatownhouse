@@ -8735,4 +8735,75 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "indonesia-golden-visa-bali-property",
+    title: "Indonesia's Golden Visa: Can a Bali Property Purchase Qualify?",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 135,
+    metaDescription:
+      "Indonesia's Golden Visa requires a USD 1 million apartment purchase, not a leasehold villa. Here is what Bali property buyers need to know about the Golden Visa and its alternatives.",
+    body: `<p>Indonesia's Golden Visa was introduced on 24 August 2023 under Permenkumham No. 22/2023, amended in 2024 by Permenkumham 11/2024. It offers a multi-year stay permit for foreign investors who meet defined financial or property thresholds. For most Bali property buyers, the direct answer is no: a leasehold villa does not qualify. The Golden Visa property route requires purchase of an apartment or condominium in Indonesia at a minimum value of USD 1 million, which under the current framework supports a 10-year stay permit.</p>
+<p>The apartment requirement is a strict filter that excludes nearly every product in the Bali off-plan market. Landed villas, whether held on leasehold, as a Hak Pakai right under a PT PMA company structure, or on any other title arrangement available to foreigners, do not meet the Golden Visa criteria. The property route requires a strata-title condominium unit, the type of product more common in Jakarta and Surabaya than in Bali's villa-dominated residential market.</p>
+<p>For comparison, the UAE Golden Visa sets a property threshold of AED 2 million (roughly USD 545,000) and accepts completed residential units in that bracket. Indonesia's USD 1 million floor is higher in nominal terms, and the apartment-only restriction removes most of the Bali market from consideration.</p>
+<p>Investors seeking an Indonesian residency pathway at a lower entry point have two realistic options. The Second Home Visa, available since late 2022, grants a 5- or 10-year stay permit to foreign nationals who place USD 130,000 in an approved Indonesian bank account or acquire qualifying property at that value. A foreign investor who establishes a PT PMA in Indonesia and takes a director role can apply for a director-level KITAS (limited stay permit), giving multi-year residency tied to the company's operational status.</p>
+<p>If the Golden Visa is the goal, the most direct property-based route is purchasing a luxury apartment in Jakarta or another major Indonesian city at or above USD 1 million. Bali off-plan townhouses and villas offer genuine investment and lifestyle value, but they sit outside the Golden Visa framework as currently written. Property thresholds can change; verify the current requirements with a registered Indonesian immigration lawyer before proceeding. This article is general information only and not immigration or legal advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question:
+          "How does the Indonesia Golden Visa differ from the Bali Second Home Visa?",
+        answer:
+          "The Indonesia Golden Visa requires a minimum USD 1 million apartment purchase (or a qualifying financial investment) and targets high-net-worth individuals and investors. The Second Home Visa has a much lower threshold of USD 130,000 placed in an approved Indonesian bank account or used to purchase qualifying property. For most Bali villa buyers, the Second Home Visa is the more accessible residency route.",
+      },
+      {
+        question:
+          "Does buying a leasehold villa in Bali qualify for the Indonesia Golden Visa?",
+        answer:
+          "No. Under Permenkumham No. 22/2023 and its 2024 amendment, the Golden Visa property route is limited to apartments or condominiums registered as strata-title units. Landed villas on leasehold, Hak Pakai, or PT PMA structures do not qualify. Only a strata-title apartment purchased at USD 1 million or more meets the property-based Golden Visa criteria.",
+      },
+      {
+        question:
+          "How much does a foreign investor need to spend to get the Indonesia Golden Visa through property?",
+        answer:
+          "A minimum of USD 1 million in a qualifying Indonesian apartment or condominium. The financial investment route offers a 5-year option at USD 350,000 and a 10-year option at USD 700,000, invested in government bonds, IDX-listed shares, or mutual funds. Consult a licensed Indonesian immigration lawyer for the requirements that apply to your specific situation.",
+      },
+    ],
+    publishedAt: "2026-12-08",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/golden-visa-luxury-apartment-building-tropical.webp",
+    gallery: [
+      {
+        url: "/blog/indonesia-passport-golden-visa-yogyakarta.webp",
+        alt: "Person holding an Indonesian passport (Paspor Republik Indonesia) at Yogyakarta International Airport, illustrating the documentation required for Indonesia's Golden Visa residency permit application",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/39075598/",
+      },
+      {
+        url: "/blog/luxury-condo-tower-glass-balconies-palms.webp",
+        alt: "Modern high-rise condominium tower with glass balconies and palm trees, representing the type of strata-title apartment that qualifies for Indonesia's Golden Visa under the USD 1 million investment threshold",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/17347992/",
+      },
+    ],
+    citations: [
+      {
+        label:
+          "Directorate General of Immigration (Ditjen Imigrasi) - Official Press Release on Golden Visa Regulation: announces Permenkumham No. 22/2023 (amended by No. 11/2024), setting the legal basis, stay periods, and investment thresholds for Indonesia's Golden Visa. Tier 1: official Indonesian government immigration authority.",
+        url: "https://imigrasi.go.id/en/2023/09/02/aturan-hukum-golden-visa-disahkan-tarik-orang-asing-berkualitas-untuk-berinvestasi",
+      },
+      {
+        label:
+          "Emerhub - Indonesia Golden Visa: explains the financial and property investment thresholds, visa categories, eligibility criteria, and application process for the Indonesia Golden Visa under the current regulation. Tier 2: established Indonesia company formation and legal compliance firm.",
+        url: "https://emerhub.com/indonesia/golden-visa/",
+      },
+      {
+        label:
+          "Fragomen - Indonesia Golden Visa Program Introduced: legal analysis of the Golden Visa program's eligibility routes, investment thresholds, and practical implications for foreign investors, covering both the financial and property-based application tracks. Tier 2: global immigration law firm.",
+        url: "https://www.fragomen.com/insights/indonesia-golden-visa-program-introduced.html",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
