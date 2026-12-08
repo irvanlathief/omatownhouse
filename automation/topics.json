@@ -3164,7 +3164,7 @@
     },
     {
       "id": "indonesia-golden-visa-bali-property",
-      "status": "drafting",
+      "status": "published",
       "priority": 125,
       "theme": "lifestyle",
       "atpType": "what",
@@ -3184,8 +3184,8 @@
       "category": "lifestyle",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-08",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/194"
     },
     {
       "id": "sanur-vs-canggu-property-investment",
