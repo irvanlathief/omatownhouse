@@ -8806,4 +8806,74 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "sanur-vs-canggu-property-investment",
+    title: "Sanur vs Canggu for Property Investment in Bali",
+    category: "location",
+    imageUrl: null,
+    sortOrder: 136,
+    metaDescription: "Sanur vs Canggu for property investment: land prices, rental yields, renter profiles and the Sanur Health SEZ compared for foreign buyers.",
+    body: `<p>Canggu typically delivers higher short-term rental yields; Sanur suits investors who want lower entry costs, more stable demand, and a structural tailwind from the government-backed Sanur Health Special Economic Zone. Which fits better depends on your investment goal.</p>
+
+<p>On entry cost, the gap is consistent. Sanur leasehold land sits at roughly USD 250 to 450 per sqm in mid-tier locations, while Canggu leasehold land runs USD 400 to 700 per sqm for comparable plots, according to independent market analysis. Canggu prime streets push higher still.</p>
+
+<p>Rental yields follow the same pattern. Canggu villas targeting short-stay visitors and digital nomads report gross yields in the 10 to 15 percent range on well-managed properties. Sanur villas run roughly 8 to 12 percent gross. Sanur's higher proportion of long-stay tenants keeps cleaning and changeover costs lower, so net yield often sits closer to gross than a typical Canggu short-stay operation. These are industry estimates from active agents, not audited data, and actual returns will vary by property, management, and market conditions. This article is general information only and not financial advice.</p>
+
+<p>Renter profiles explain a lot of the difference. Canggu draws surfers, remote workers, and fitness-focused visitors on short stays. Sanur attracts families, long-stay expats, and medical tourists. The <a href="https://emerhub.com/bali/a-guide-to-bali-special-economic-zones-sezs/" data-external="true">Sanur Health Special Economic Zone</a>, a 41-hectare government-designated health tourism hub, now has an operational anchor hospital (Bali International Hospital, opened April 2025). That infrastructure adds a demand driver for the Sanur rental market that Canggu does not have.</p>
+
+<p>Both areas operate under the same Indonesian ownership rules. Foreigners cannot hold freehold Hak Milik title directly. The standard routes are a leasehold, typically 25 to 30 years extendable by agreement, or a PT PMA company holding HGB title. If you are comparing the two areas purely on investment merit, ownership structure is not the deciding factor.</p>
+
+<p>For maximum short-stay yield, Canggu has historically led. For lower entry cost, steadier occupancy, and a demand tailwind from the Sanur SEZ, Sanur offers a different risk-return profile worth evaluating. Neither is clearly better across every dimension.</p>`,
+    venues: [
+      { name: "Sanur Beach", distance: "40-50 min", coords: "-8.6868,115.2622", url: "https://maps.google.com/?q=Sanur+Beach+Bali" },
+      { name: "Canggu (Batu Bolong Beach)", distance: "20-25 min", coords: "-8.6478,115.1385", url: "https://maps.google.com/?q=Canggu+Bali" },
+    ],
+    faq: [
+      {
+        question: "Are Sanur or Canggu rental yields higher for investment villas?",
+        answer: "Canggu has historically posted higher gross yields, with well-managed short-stay villas in the 10 to 15 percent range. Sanur runs roughly 8 to 12 percent gross. Sanur's long-stay tenants reduce turnover costs, so net yield often sits closer to gross. All figures are industry estimates, not guarantees.",
+      },
+      {
+        question: "How do land prices in Sanur compare to Canggu?",
+        answer: "Sanur leasehold land typically falls in the USD 250 to 450 per sqm range for mid-tier plots. Canggu leasehold land generally runs USD 400 to 700 per sqm for comparable positions, with prime streets going higher. Both markets have risen significantly since 2021.",
+      },
+      {
+        question: "Who are the typical renters in Sanur vs Canggu and how does that affect yield?",
+        answer: "Canggu attracts short-stay surfers, digital nomads, and fitness tourists, which drives higher peak yields but also higher turnover and cleaning costs. Sanur draws families, long-stay expats, and medical tourists, particularly since the Sanur Health SEZ opened its Bali International Hospital in April 2025. Sanur's mix produces steadier year-round occupancy.",
+      },
+    ],
+    publishedAt: "2026-12-09",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/sanur-pier-drone-aerial.webp",
+    gallery: [
+      {
+        url: "/blog/sanur-sunset-beach-gazebo.webp",
+        alt: "Silhouette of a traditional Balinese pavilion gazebo at sunset on Sanur beach, illustrating the calm east-facing shoreline that attracts long-stay expats and medical tourists to the Sanur rental market",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/a-hut-on-a-beach-at-sunset-in-sanur-bali-5939986/",
+      },
+      {
+        url: "/blog/canggu-la-laguna-beachfront.webp",
+        alt: "Ornate red-domed wooden wagon hut at La Laguna beach club in Canggu, Bali, representing Canggu's eclectic hospitality scene and the short-stay lifestyle demand that drives villa rental yields in the area",
+        credit: "Pexels / Rachel Claire",
+        sourceUrl: "https://www.pexels.com/photo/la-laguna-restaurant-in-canggu-bali-5864702/",
+      },
+    ],
+    citations: [
+      {
+        label: "Jarniascyril - Bali Real Estate Price Comparison: Seminyak, Canggu, Ubud, Sanur (2025): compares leasehold land prices and market trends across Bali areas including Sanur and Canggu, giving the USD 250-450 per sqm Sanur range versus USD 400-700 per sqm Canggu range. Tier 2: established international property analysis.",
+        url: "https://www.jarniascyril.com/international-real-estate/invest-in-real-estate-bali-indonesia/bali-real-estate-price-evolution-comparison-seminyak-canggu-ubud-sanur/",
+      },
+      {
+        label: "Magnum Estate - Sanur Bali Property Investment 2026: covers rental yields, entry prices, and market dynamics for Sanur, citing gross yields of 8 to 12 percent and the structural demand impact of the Sanur Health SEZ. Tier 2: established Bali property agency.",
+        url: "https://magnumestate.com/blog/sanur-bali-property-investment",
+      },
+      {
+        label: "Emerhub - Guide to Bali Special Economic Zones: explains the Sanur Health SEZ designation, its 41-hectare footprint, and investment framework for businesses operating within it. Tier 2: established Indonesia legal and company-setup firm.",
+        url: "https://emerhub.com/bali/a-guide-to-bali-special-economic-zones-sezs/",
+      },
+    ],
+    showMap: true,
+  },
 ];
