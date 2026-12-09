@@ -3189,7 +3189,7 @@
     },
     {
       "id": "sanur-vs-canggu-property-investment",
-      "status": "drafting",
+      "status": "published",
       "priority": 126,
       "theme": "location",
       "atpType": "vs",
@@ -3209,8 +3209,8 @@
       "category": "location",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-09",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/195"
     },
     {
       "id": "bali-villa-bedroom-count-investment-roi",
