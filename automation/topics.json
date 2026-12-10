@@ -3214,7 +3214,7 @@
     },
     {
       "id": "bali-villa-bedroom-count-investment-roi",
-      "status": "drafting",
+      "status": "published",
       "priority": 127,
       "theme": "investment",
       "atpType": "how",
@@ -3234,8 +3234,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-10",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/196"
     },
     {
       "id": "bali-off-plan-warranty-defect-liability",
