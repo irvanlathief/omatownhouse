@@ -8876,4 +8876,79 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     showMap: true,
   },
+  {
+    slug: "bali-villa-bedroom-count-investment-roi",
+    title: "1-Bedroom vs 2-Bedroom vs 3-Bedroom Bali Villa for Investment",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 137,
+    metaDescription: "Which bedroom count earns the best Bali villa rental return? Compare 1-bedroom, 2-bedroom, and 3-bedroom Bali villas on nightly rates, occupancy, and payback period.",
+    body: `<p>The two-bedroom configuration is the most frequently recommended Bali villa size for first-time foreign investors, based on the balance of nightly rate, occupancy, and construction cost. That said, the right choice depends on your budget and the guest profile you want to serve.</p>
+
+<p>A one-bedroom villa draws couples, solo travelers, and digital nomads seeking privacy. Buy-in cost is lowest, occupancy tends to be steady year-round, and the property is simpler to manage. The constraint is income: even at high occupancy, one bedroom limits total annual revenue. Well-managed 1-bedroom villas with a private pool in Canggu and Seminyak typically book in the USD 100 to USD 180 per night range at competitive base rates, with lower-cost areas like Tabanan and <a href="/blog/where-is-kaba-kaba-bali">Kaba Kaba</a> generally running USD 60 to USD 130.</p>
+
+<p>The two-bedroom unit serves a broader audience: couples booking separately, small families, and friend groups. The step up in nightly rate from one to two bedrooms is proportionally larger than the increase from two to three. <a href="https://www.airdna.co/vacation-rental-data/app/id/default/bali/overview" data-external="true">AirDNA</a>, which tracks more than 80,000 short-term rental listings across Bali, shows that the market-wide average daily rate sits around USD 130. Within that pool, 2-bedroom listings typically earn 25 to 40 percent more per night than comparable 1-bedroom properties in the same area while sustaining similar or slightly higher annual occupancy. This combination drives a better revenue-per-dollar-invested outcome in most scenarios, which is why agents active in the Bali market consistently cite this format as the entry-investor sweet spot.</p>
+
+<p>Three-bedroom villas earn the highest total revenue per booking but draw a narrower guest pool: families with children, multi-couple groups, and corporate retreats. Bookings cluster around peak season more than smaller formats do. In prime Seminyak or Uluwatu, a well-positioned 3-bedroom property can command USD 300 to USD 500 per night at peak, but shoulder occupancy is a more critical variable to model than peak rate. The higher build cost and more variable occupancy mean the payback period is typically longer than for a 2-bedroom in the same area.</p>
+
+<p>Construction costs in Bali run from roughly USD 600 to USD 1,000 per square metre for standard to mid-range villa finishes, with luxury builds going above USD 1,500, according to established Indonesian legal and company-setup firms. A compact 2-bedroom villa of 120 to 150 square metres represents a build cost of roughly USD 100,000 to USD 180,000 before land, legal fees, and furnishing. A 3-bedroom equivalent at similar quality may run USD 180,000 to USD 350,000 or more. Land, the legal holding structure (most commonly a leasehold or <a href="/blog/pt-pma-setup-bali-property">PT PMA</a>), pool, landscaping, and furniture typically add 60 to 80 percent to the construction cost alone. These figures are industry estimates and will vary by location and specification. All property investments carry risk; this article is for general information only and is not financial advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Which bedroom count gives the best nightly rate per bedroom in Bali?",
+        answer: "On a per-bedroom basis, 1-bedroom Bali villas typically show the strongest rate because the premium for privacy and exclusivity concentrates into a single unit. The two-bedroom is the most recommended format overall because the total nightly rate is significantly higher than a 1-bedroom while occupancy stays close, producing the best revenue-per-dollar-invested outcome in most cases. The three-bedroom earns the most per booking but the per-bedroom rate and annual average occupancy are generally lower than the two-bedroom.",
+      },
+      {
+        question: "Are smaller 1-bedroom Bali villas easier to fill than larger ones?",
+        answer: "Yes, occupancy data for Bali short-term rentals suggests smaller villas fill more consistently across the year. One-bedroom villas draw from a larger pool of couples, solo travelers, and digital nomads. Three-bedroom villas fill most reliably at peak season (July to August and the Christmas to New Year window) but can see softer demand during shoulder months (February to May and late October through November). In well-managed portfolios the annual occupancy gap between formats is not dramatic, but 1-bedroom properties show less seasonal variance.",
+      },
+      {
+        question: "How does villa size affect construction cost and payback period in Bali?",
+        answer: "Construction cost scales roughly with built area. A compact 1-bedroom villa of 60 to 90 square metres may cost USD 50,000 to USD 90,000 to build at a standard finish, while a 2-bedroom of 120 to 150 square metres runs roughly USD 100,000 to USD 180,000, and a 3-bedroom of 200 to 300 square metres may cost USD 180,000 to USD 350,000 or more. These are build-only estimates from industry sources; land, legal structure, pool, and furnishing add substantially to the total. Because it balances income potential against capital outlay, the 2-bedroom typically offers the shortest payback period among the three formats.",
+      },
+    ],
+    publishedAt: "2026-12-10",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/bali-villa-pool-rice-field-aerial.webp",
+    gallery: [
+      {
+        url: "/blog/bali-villa-pool-rice-field-aerial.webp",
+        alt: "Aerial view of a Bali investment villa with a private pool surrounded by lush gardens and rice fields, illustrating the landscape and scale of a typical mid-range 2-bedroom pool villa in rural Tabanan or Ubud",
+        credit: "Pexels / Tom Fisk",
+        sourceUrl: "https://www.pexels.com/photo/36965360/",
+      },
+      {
+        url: "/blog/bali-two-bedroom-villa-aerial-layout.webp",
+        alt: "Overhead aerial view of a compact Balinese two-bedroom villa showing two pavilion-style bedroom wings flanking a small private plunge pool, surrounded by tropical garden plantings",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/34054904/",
+      },
+      {
+        url: "/blog/bali-villa-resort-complex-pool-aerial.webp",
+        alt: "Bird's-eye aerial view of a Bali villa resort complex with two large lap pools flanked by villa buildings, lush manicured hedges, and sun loungers, illustrating the scale of a larger multi-bedroom villa investment",
+        credit: "Pexels / Lukas Jahn",
+        sourceUrl: "https://www.pexels.com/photo/35068661/",
+      },
+    ],
+    citations: [
+      {
+        label: "AirDNA Bali Short-Term Rental Market Overview: tracks more than 80,000 active Bali STR listings, reporting market-wide average daily rate (~USD 130) and occupancy trends used as the benchmark for Bali short-term rental performance comparisons. Tier 2: established STR data and analytics platform.",
+        url: "https://www.airdna.co/vacation-rental-data/app/id/default/bali/overview",
+      },
+      {
+        label: "Airbtics - Annual Airbnb Revenue in Bali: Bali villa occupancy data, average daily rates, and annual revenue analysis for short-term rental listings on the island. Tier 2: STR data platform.",
+        url: "https://airbtics.com/annual-airbnb-revenue-in-bali-indonesia/",
+      },
+      {
+        label: "Emerhub - Building a Villa in Bali: construction cost guidance, permitting overview, and per-sqm cost estimates for villa development in Bali from a Tier 2 established Indonesia legal and company-setup firm.",
+        url: "https://emerhub.com/bali/building-a-villa-in-bali-and-what-you-need-to-know/",
+      },
+      {
+        label: "Cekindo - Building a Villa in Bali: cost guidance for villa construction in Bali, covering per-sqm ranges, permitting requirements, and legal considerations for a foreign investor building or buying an off-plan villa. Tier 2: established Indonesia legal and company-setup firm.",
+        url: "https://www.cekindo.com/blog/building-villa-in-bali",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
