@@ -3239,7 +3239,7 @@
     },
     {
       "id": "bali-off-plan-warranty-defect-liability",
-      "status": "drafting",
+      "status": "published",
       "priority": 128,
       "theme": "off-plan",
       "atpType": "what",
@@ -3259,8 +3259,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-11",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/197"
     },
     {
       "id": "bali-short-term-rental-regulation-2025",
