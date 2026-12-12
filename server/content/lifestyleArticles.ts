@@ -8951,4 +8951,75 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-off-plan-villa-warranty-defect-liability",
+    title: "Bali Off-Plan Villa Warranty: What Buyers Are Entitled To",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 138,
+    metaDescription: "Indonesian law sets a 10-year structural warranty on new Bali villas, but defect liability is set by contract. Here is what your PPJB should include.",
+    body: `<p>Indonesian Law No. 2 of 2017 on Construction Services sets a 10-year building-failure liability period from the date of final handover for structural collapse or malfunction. Beyond that, there is no statutory minimum for cosmetic or performance defects, which means your defect rights after a Bali off-plan handover depend almost entirely on what the PPJB (binding sale agreement) says.</p>
+
+<p>The 10-year rule covers structural failure (kegagalan bangunan) - situations where the building collapses or ceases to function as designed. The contractor must state this obligation explicitly in the construction contract and can transfer it via insurance. After 10 years, liability shifts to the building owner. This provision applies regardless of nationality and is part of Indonesia's construction services framework as consolidated by Law 6/2023.</p>
+
+<p>For everything short of structural failure - cracked tiles, faulty plumbing, water ingress, poorly fitted windows - no Indonesian statute sets a minimum defect liability period. <a href="https://ssek.com/?p=1715" data-external="true">SSEK</a>, one of Indonesia's leading law firms, confirms the gap: "Unlike building failure, there are no specific provisions in Law No. 2 and its implementing regulations on the liability period of the contractor concerning building defects." In practice, Bali developers offer anywhere from 3 to 24 months for defects depending on what the buyer negotiates before signing. A 6-month cosmetic defect period is the most common short-form offer; serious buyers push for 12 months minimum with structural elements covered up to the full 10-year statutory period.</p>
+
+<p>Before signing a Bali PPJB, ask your lawyer to include: a minimum 12-month defect liability period for cosmetic and mechanical defects, explicit 10-year coverage for structural elements matching the statutory standard, a joint snagging inspection at handover with a written defect schedule signed by both parties, a fixed developer response deadline (10 working days is reasonable), and confirmation of the arbitration forum or court jurisdiction for disputes. BANI (Badan Arbitrase Nasional Indonesia) is the most common arbitration body in Bali developer contracts.</p>
+
+<p>If a developer refuses to honor warranty terms, start with a formal written demand that cites the specific PPJB warranty clause and documents defects with photos and dates. Consumer protection remedies are available via BPSK under <a href="https://aseanconsumer.org/file/pdf_file/04%20Law-No.-8-Concerning-Consumer-Protection.pdf" data-external="true">Law No. 8 of 1999</a>. For larger claims, breach of contract (wanprestasi) under the Civil Code is an option. As a foreign buyer not based in Indonesia, retaining a local Indonesian lawyer who reviews the contract before you sign is the single most effective protection available.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "How long is the standard warranty period for a newly built Bali villa?",
+        answer: "Under Indonesian Law No. 2 of 2017 on Construction Services, structural failure carries a maximum 10-year liability period from handover. For cosmetic and performance defects, no statute sets a minimum - it depends entirely on the PPJB. In practice, Bali developers offer 3 to 24 months; a 6-month cosmetic defect period is common, while buyers who negotiate can typically secure 12 months minimum.",
+      },
+      {
+        question: "What structural defects is a Bali developer required to fix after handover?",
+        answer: "Under the 10-year building-failure rule, developers are liable for structural collapse or failure that makes the building cease to function as designed. For defects short of that level - cracked finishes, leaking roofs, faulty windows, plumbing issues - there is no statutory minimum liability period. The developer's obligation to fix these depends on what the PPJB says. A joint snagging inspection at handover, with a signed written defect schedule, is therefore critical.",
+      },
+      {
+        question: "What can a foreign buyer do if the developer refuses to honor the warranty on a Bali villa?",
+        answer: "Start with a formal written demand citing the PPJB warranty clause and documenting defects with photos and dates. Most Bali developer contracts specify BANI arbitration for disputes. General consumer protection remedies are also available via BPSK under Law No. 8 of 1999. For larger claims, breach of contract (wanprestasi) under the Civil Code is an option. Retaining a local Indonesian lawyer before you sign the PPJB is the most effective way to ensure warranty clauses are enforceable.",
+      },
+    ],
+    publishedAt: "2026-12-11",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/villa-defect-inspection-checklist-clipboard.webp",
+    gallery: [
+      {
+        url: "/blog/villa-defect-inspection-checklist-clipboard.webp",
+        alt: "Home inspection checklist on a clipboard reviewed by buyer and agent at property handover, covering foundation, interior, plumbing, roof, and electrical checks",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/checklist-on-a-clipboard-8293635/",
+      },
+      {
+        url: "/blog/property-warranty-contract-review-agent.webp",
+        alt: "Real estate agent explaining a property warranty clause in a contract to buyers inside a newly completed property at handover",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/a-real-estate-agent-discussing-a-document-to-a-man-7415057/",
+      },
+      {
+        url: "/blog/villa-keys-handover-new-owner.webp",
+        alt: "Couple receiving villa keys from a broker at off-plan property handover, the moment when defect liability and warranty obligations begin",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/a-couple-receiving-keys-from-a-broker-8730048/",
+      },
+    ],
+    citations: [
+      {
+        label: "SSEK - Building Failure Liability in Indonesia's Construction Sector: analysis of Law No. 2/2017 on Construction Services confirming the 10-year building-failure liability rule and the absence of a statutory defect liability period for cosmetic and performance defects. Tier 2: leading Indonesian law firm.",
+        url: "https://ssek.com/?p=1715",
+      },
+      {
+        label: "ABNR - New Construction Services Law (Law No. 2 of 2017): legal alert summarizing key contractor obligations under Indonesia's construction law, including liability for building failure and the contractual nature of defect periods. Tier 2: leading Indonesian law firm.",
+        url: "https://www.abnrlaw.com/news/new-construction-services-law-ndash-law-number-2-of-2017",
+      },
+      {
+        label: "Law No. 8 of 1999 on Consumer Protection (UUPK) - ASEAN Consumer: official English text of Indonesia's consumer protection law, the basis for BPSK dispute resolution available to buyers when developers refuse to honor warranty or defect obligations. Tier 1: official legislation.",
+        url: "https://aseanconsumer.org/file/pdf_file/04%20Law-No.-8-Concerning-Consumer-Protection.pdf",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
