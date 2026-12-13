@@ -9022,4 +9022,75 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-short-term-rental-regulation-foreign-owners",
+    title: "Bali Short-Term Rental Regulations: What Foreign Owners Must Know",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 139,
+    metaDescription: "Foreign-owned Bali villas need an NIB, accommodation KBLI license, and NPWPD to rent short-term legally. Here is what the 2025 crackdown means for owners.",
+    body: `<p>Renting a Bali villa short-term is legal, but only if the property holds the right license stack. A listing on Airbnb or Booking.com is not sufficient. Every villa rented to tourists for fewer than 30 nights must register as a commercial accommodation business under Indonesian law.</p><p>The core requirement is an NIB (business identification number) obtained through the <a href="https://oss.go.id" data-external="true">OSS-RBA system</a>, paired with a tourism accommodation KBLI code. Whole-property short-term villas use KBLI 55193, which is now transitioning to 55203 (Vila) under the revised KBLI 2025 classification. Beyond the NIB, a legally operating villa also needs a valid PBG building permit, an SLF Certificate of Feasibility, and an NPWPD (local tourism tax registration number) for Bali's Hotel and Restaurant Tax (PHR).</p><p>Foreign individuals cannot hold any of these licenses in their own name. The smaller Pondok Wisata (homestay) license under KBLI 55130 is restricted to Indonesian citizens. The standard path for a foreign owner is to hold the villa and its business licenses through a PT PMA company, registered under the accommodation KBLI code and issued an NIB via OSS-RBA. Some accommodation KBLI categories carry additional restrictions under provincial regulations, so independent legal advice is essential before choosing your KBLI.</p><p>Bali has moved from informal tolerance to active enforcement. Governor I Wayan Koster estimated that tens of thousands of villas were operating without permits, primarily in Badung, Denpasar, and Gianyar. In 2025, the governor summoned eight major booking platforms including Airbnb and Booking.com and ordered them to delist any property that lacked an NPWPD. Under Government Regulation No. 28 of 2025, all short-term accommodation businesses were required to complete NIB registration by 31 March 2026. After that deadline, enforcement became stricter.</p><p>If your villa does not yet have an NIB and NPWPD, the first step is to work with a licensed Indonesian notary and business setup firm to register through OSS-RBA. Getting the structure right from the start, ideally before the first guest checks in, is both cheaper and simpler than a retroactive correction. A villa caught operating unlicensed faces platform delisting, potential closure by local authorities, and back-collection of unpaid PHR tax. This article is for general information only and is not legal or financial advice. Consult a licensed Indonesian lawyer for guidance specific to your property and ownership structure.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "What is an NPWPD and why does my Bali villa need one?",
+        answer: "An NPWPD is a local tourism tax registration number issued by the Bali provincial government. It registers your villa as a collector of the Hotel and Restaurant Tax (PHR), which guests pay at around 10% of the nightly rate. Without an NPWPD, Bali's governor has ordered booking platforms to delist the property, so it is now a practical prerequisite for staying listed on Airbnb and Booking.com.",
+      },
+      {
+        question: "Can a foreigner hold a Pondok Wisata homestay license in Bali?",
+        answer: "No. The Pondok Wisata license (KBLI 55130) is restricted to Indonesian citizens and locally-owned entities. Foreign investors must operate through a PT PMA company that holds the NIB and accommodation license under the relevant KBLI code for a villa or short-stay property.",
+      },
+      {
+        question: "What happened to unlicensed Bali villas listed on Airbnb?",
+        answer: "Bali's governor summoned eight major booking platforms in 2025 and ordered them to delist any property that could not provide an NPWPD (local tax number). The delisting program targets unlicensed villas operating outside the tax system rather than a blanket ban on short-term rentals or foreign ownership.",
+      },
+      {
+        question: "What is the difference between a Pondok Wisata and a Vila license in Bali?",
+        answer: "Pondok Wisata (KBLI 55130) is a small homestay license for owner-occupied properties with up to 5 guest bedrooms. The Vila category (KBLI 55193, transitioning to 55203) covers whole-property short-term rentals where the owner does not live on-site. Most foreign-owned investment villas fall under the Vila category.",
+      },
+    ],
+    publishedAt: "2026-12-13",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/bali-villa-rental-license-inspection-doorway.webp",
+    gallery: [
+      {
+        url: "/blog/bali-villa-rental-license-inspection-doorway.webp",
+        alt: "Property compliance inspector with clipboard conducting a rental permit check at a residential property doorway, representing the kind of enforcement Bali is now applying to unlicensed short-term rentals",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/8293667/",
+      },
+      {
+        url: "/blog/bali-traditional-villa-entrance-stairway-compound.webp",
+        alt: "Traditional Balinese stone stairway leading to a villa compound entrance surrounded by tropical foliage, representing the type of property subject to Bali short-term rental licensing rules",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/7987628/",
+      },
+      {
+        url: "/blog/accommodation-reception-desk-registration-license.webp",
+        alt: "Licensed accommodation reception desk with a brass reception bell and nameplate, representing the professional hospitality registration that Bali villa short-term rentals must meet under Indonesian tourism business licensing",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/3771811/",
+      },
+    ],
+    citations: [
+      {
+        label: "The Jakarta Post - Bali tightens crackdown on unlicensed tourist accommodation (May 2026): reports Bali governor summoning booking platforms and ordering delisting of villas without NPWPD. Tier 2: established press.",
+        url: "https://www.thejakartapost.com/business/2026/05/25/bali-tightens-crackdown-on-unlicensed-tourist-accommodation.html",
+      },
+      {
+        label: "South China Morning Post - Indonesia rules out Airbnb ban after Bali crackdown push: confirms Indonesia will not ban Airbnb but Bali is enforcing existing licensing rules more strictly. Tier 2: established press.",
+        url: "https://www.scmp.com/week-asia/lifestyle-culture/article/3336074/indonesia-closes-door-airbnb-ban-after-bali-governor-seeks-curb-unlicensed-rentals",
+      },
+      {
+        label: "Emerhub - Pondok Wisata (homestay) license guide: confirms Pondok Wisata is restricted to Indonesian citizens and details the NIB and accommodation KBLI registration process for Bali villas. Tier 2: licensed Indonesian business setup firm.",
+        url: "https://emerhub.com/bali/pondok-wisata-bali-homestay-license/",
+      },
+      {
+        label: "Investinasia.id - Bali villa business registration guide: explains PT PMA route for foreign owners and the KBLI codes applicable to short-term villa accommodation in Bali. Tier 2: Indonesian business setup firm.",
+        url: "https://investinasia.id/blog/bali-villa-business-registration-guide/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
