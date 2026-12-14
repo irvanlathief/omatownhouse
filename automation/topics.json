@@ -3289,7 +3289,7 @@
     },
     {
       "id": "transfer-bali-villa-to-spouse-family-member",
-      "status": "drafting",
+      "status": "published",
       "priority": 130,
       "theme": "foreign-ownership",
       "atpType": "how",
@@ -3309,8 +3309,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-14",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/199"
     },
     {
       "id": "bali-property-price-to-rent-ratio",
