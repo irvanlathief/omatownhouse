@@ -9093,4 +9093,69 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "transfer-bali-villa-to-spouse-family-member",
+    title: "Transferring a Bali Villa to a Spouse or Family Member",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 140,
+    metaDescription: "How to transfer a Bali villa or PT PMA shares to a spouse or adult child: leasehold assignment, PPh hibah exemption, BPHTB, and share transfer steps explained.",
+    body: `<p>You can transfer a Bali villa to a spouse or adult child through one of two routes: a leasehold assignment or a PT PMA share transfer. Which path you take depends on how you currently hold the property and whether the recipient qualifies to hold it in their own right.</p><p>For a leasehold (Hak Sewa), the transfer is an assignment of a contractual right, not a title transfer. Because no land title changes hands, BPHTB (the acquisition duty at 5%) typically does not apply. What does apply is PPh on the value of the leasehold right being assigned. Under <a href="https://news.ddtc.co.id/berita/nasional/1810543/pmk-812024-atur-pengecualian-pph-phtb-dan-ppjb-apa-ada-perubahannya" data-external="true">PMK 81/2024 Article 200</a>, that PPh is exempt where there is no business or employment relationship between the parties and the recipient is a direct bloodline relative one degree away: a spouse, parent, or child. You need a DJP exemption certificate before the PPAT can proceed. The original landowner must also consent if the lease restricts assignment, so read that clause before approaching a PPAT (land deed official). The receiving family member can hold a leasehold as a foreign individual without an Indonesian stay permit, which makes this route accessible to non-resident spouses and adult children abroad.</p><p>For a PT PMA, the cleaner route is a share transfer rather than a property deed transfer. Because the land title stays in the company name throughout, no BPHTB is triggered on the underlying property. The process involves four steps: a General Meeting of Shareholders (RUPS) approving the transfer, a notarized Deed of Transfer of Shares (Akta Pemindahan Hak atas Saham), filing through the SABH online system within 30 days per <a href="https://investinasia.id/blog/how-to-transfer-shares-in-an-indonesian-pt-pma/" data-external="true">Indonesia's company law procedures</a>, and updating the OSS/BKPM investment registration. The recipient must meet PT PMA foreign shareholder eligibility; check the KBLI positive list to confirm the company's business classification allows the new ownership split. Income tax on a PT PMA share transfer to family is not automatically exempt under the hibah rules, since shares are not land or buildings, so get specific advice from an Indonesian tax consultant before signing.</p><p>Both routes require a licensed PPAT or notary. As <a href="https://sevenstonesindonesia.com/blog/transfer-property-ownership-in-indonesia/" data-external="true">Seven Stones Indonesia's property ownership guide</a> explains, BPN will not register any change without proof that PPh and BPHTB (where applicable) have been settled. Allow four to eight weeks for the full process, more if the DJP exemption certificate takes time. This is general information and not legal or tax advice; confirm current requirements with a qualified Indonesian property lawyer and your PPAT before proceeding.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "What tax applies when transferring a Bali leasehold to a family member?",
+        answer: "Under PMK 81/2024 Article 200, PPh (income tax on the transferred value) is exempt when the recipient is a direct bloodline relative one degree away -- a spouse, parent, or adult child -- and there is no business or employment relationship between the parties. You need a DJP exemption certificate before the PPAT can sign the deed. BPHTB (the 5% acquisition duty) typically does not apply to a leasehold assignment because no registered land title changes hands.",
+      },
+      {
+        question: "Can a foreign spouse receive a Bali leasehold without paying transfer tax?",
+        answer: "Yes, if the PPh hibah (gift) exemption applies. Under PMK 81/2024, a gift to a spouse who is a direct-line relative with no business ties to the transferor is exempt from PPh on the transferred leasehold value. BPHTB is typically not triggered by a leasehold assignment. The spouse must qualify to hold a leasehold in their own name, which any foreign individual can do without needing an Indonesian stay permit.",
+      },
+      {
+        question: "Is it easier to transfer PT PMA shares to family than to transfer a leasehold directly?",
+        answer: "Often yes, because a PT PMA share transfer does not require the landowner's consent, sidesteps any leasehold assignment clause complications, and does not trigger BPHTB on the underlying property. The process involves a notarized Deed of Transfer of Shares, an RUPS resolution, and a SABH filing within 30 days. The main constraint is that the recipient must qualify as a PT PMA foreign shareholder under Indonesia's investment rules, so check the KBLI positive list before proceeding.",
+      },
+    ],
+    publishedAt: "2026-12-14",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/couple-property-transfer-review-documents.webp",
+    gallery: [
+      {
+        url: "/blog/family-reviewing-property-transfer-documents.webp",
+        alt: "Family reviewing property transfer documents with a legal adviser",
+        credit: "Kampus Production",
+        sourceUrl: "https://www.pexels.com/photo/8729975/",
+      },
+      {
+        url: "/blog/property-deed-assignment-signing.webp",
+        alt: "Hand signing a property deed assignment document",
+        credit: "Olha Ruskykh",
+        sourceUrl: "https://www.pexels.com/photo/7504780/",
+      },
+    ],
+    citations: [
+      {
+        label: "DDTC News - PMK 81/2024: PPh hibah exemption for land and building gifts to direct bloodline relatives one degree away (spouse, parent, child) with no business relationship. Tier 1: Indonesian tax authority regulation.",
+        url: "https://news.ddtc.co.id/berita/nasional/1810543/pmk-812024-atur-pengecualian-pph-phtb-dan-ppjb-apa-ada-perubahannya",
+      },
+      {
+        label: "Direktorat Jenderal Pajak (DJP) - Official guidance: inheritance (waris) is fully exempt from PPh under PMK 81/2024 Article 200(1)(d); a tax exemption certificate from DJP is still required. Tier 1: Indonesian tax authority.",
+        url: "https://pajak.go.id/sites/default/files/2025-09/KT-16_2025%20%28Revisi%20Keterangan%20Tertulis%20Nomor%20KT-15_2025%29%20Warisan%20Bukan%20Objek%20Pajak%20Penghasilan_merged.pdf",
+      },
+      {
+        label: "DDTC News - Regional BPHTB reductions of up to 50% for hibah and waris transfers to direct-line relatives; national minimum NPOPTKP is IDR 300 million for such transfers. Tier 1: regional tax regulation analysis.",
+        url: "https://news.ddtc.co.id/berita/daerah/1805304/pemda-beri-diskon-bphtb-50-untuk-hibah-dan-waris-begini-ketentuannya",
+      },
+      {
+        label: "Investinasia.id - PT PMA share transfer procedure in Indonesia: RUPS, notarial Akta Pemindahan Hak atas Saham, SABH filing within 30 days, OSS update. Tier 2: Indonesian business advisory firm.",
+        url: "https://investinasia.id/blog/how-to-transfer-shares-in-an-indonesian-pt-pma/",
+      },
+      {
+        label: "Seven Stones Indonesia - Property ownership transfer guide: PPAT role, BPN registration requirements, BPHTB and PPh settlement before deed registration. Tier 2: Bali real estate advisory firm.",
+        url: "https://sevenstonesindonesia.com/blog/transfer-property-ownership-in-indonesia/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
