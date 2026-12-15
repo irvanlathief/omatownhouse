@@ -3314,7 +3314,7 @@
     },
     {
       "id": "bali-property-price-to-rent-ratio",
-      "status": "drafting",
+      "status": "published",
       "priority": 131,
       "theme": "investment",
       "atpType": "what",
@@ -3334,8 +3334,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-15",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/200"
     },
     {
       "id": "jimbaran-vs-uluwatu-property-investment",
