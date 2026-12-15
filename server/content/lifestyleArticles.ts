@@ -9158,4 +9158,65 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-property-price-to-rent-ratio",
+    title: "Bali Property Price-to-Rent Ratio vs US and Dubai",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 141,
+    metaDescription: "Bali villa gross price-to-rent ratios run 8 to 12, below Dubai villas (around 21) and most US coastal markets (16 to 40). How foreign investors should read the numbers.",
+    body: `<p>A well-managed Bali villa running short-term rentals in Canggu typically shows a gross price-to-rent ratio of 8 to 12, meaning the purchase price equals 8 to 12 years of gross rental income. Dubai villas average a ratio near 21 and most US coastal cities land between 16 and 40. For a buyer comparing markets, that gap is worth understanding.</p><p>The price-to-rent ratio divides a property's purchase price by its annual gross rent. A lower ratio means income repays the capital faster. As a rough guide, a ratio below 16 is generally read as buy-favored territory. Above 21 is considered rent-favored, as capital is tied up for a long time relative to the income it generates.</p><p><a href="https://polariusrealestate.com/en/market/bali-real-estate-market-insights-2026" data-external="true">Bali market data from April 2026</a> puts short-term managed villa gross yields at 8 to 14 percent for Canggu and Seminyak. <a href="https://bali-home-immo.com/blog/bali-property-market-h1-2026" data-external="true">Transaction data from Bali Home Immo for H1 2026</a> puts the median villa at around IDR 5.3 billion, roughly USD 316,000. At those yield and price levels, a 2-bedroom leasehold in Canggu carries a gross price-to-rent ratio of 8 to 12 on short-term rentals. Long-term leases, where yields drop to 4.5 to 7 percent, push the ratio toward 14 to 22.</p><p>Dubai's residential market data comes from an official source. The <a href="https://dubailand.gov.ae/media/gpzjz0se/dubai-real-estate-market-annual-data-review-2025-english.pdf" data-external="true">Dubai Land Department Annual Data Review for 2025</a> shows villa gross yields averaging 4.7 to 4.8 percent, which puts the villa price-to-rent ratio at around 21. Apartment yields of 7 percent bring that ratio to roughly 14 for smaller units.</p><p>US ratios vary sharply by city. <a href="https://stacker.com/stories/real-estate/price-rent-ratio-52-cities" data-external="true">Analysis aggregating Redfin and Zumper data</a> puts Miami at 15.8, still in buy-favored range, while San Jose exceeds 41 and Denver sits near 35. Most US coastal markets cluster between 25 and 40.</p><p>The Bali advantage on this metric narrows in practice. Villa management fees of 20 to 30 percent of gross revenue, short-term rental income tax, and ongoing operating costs push net yields closer to 5 to 8 percent, shifting the effective ratio toward 12 to 20. Tabanan villas near Kaba Kaba often enter at lower purchase prices than Canggu, which can keep the ratio favorable even on conservative yield assumptions. These are ranges and market estimates, not guaranteed returns, and this article does not constitute financial or investment advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "How does Bali's villa price-to-rent ratio compare to Miami or Dubai?",
+        answer: "On short-term rentals, Canggu villas carry a gross ratio of 8 to 12, well below Miami at around 16 and Dubai villas at around 21. The gap reflects higher gross yields in Bali's short-term rental market, though management costs and taxes narrow the net difference. Long-term leases in Bali push the ratio toward 14 to 22, which is closer to Dubai's range.",
+      },
+      {
+        question: "Is a lower price-to-rent ratio in Bali a sign of better investment value?",
+        answer: "A lower ratio means you recover the capital cost through rent faster on a gross basis, which is one measure of investment value. Bali's ratio of 8 to 12 for short-term rentals compares favorably on paper to Dubai (around 21) or most US cities. However, management fees, vacancy, and tax can take 30 to 50 percent off gross yield, so the effective ratio after costs may be closer to 15 to 20. Any investment decision should also weigh market liquidity, ownership structure, and exit options. This is general information and not financial advice.",
+      },
+      {
+        question: "What does a typical price-to-rent ratio look like for a 2-bedroom villa in Canggu vs Tabanan?",
+        answer: "In Canggu, a 2-bedroom leasehold villa at USD 300,000 to 350,000 running short-term rentals at an 8 to 10 percent gross yield implies a price-to-rent ratio of 10 to 12. Tabanan, including the Kaba Kaba area near Canggu, typically offers lower entry prices, so a comparable-yield property at USD 200,000 to 280,000 produces a similar or slightly better ratio. Long-term lease agreements with yields of 4.5 to 7 percent push both areas toward a ratio of 14 to 22.",
+      },
+    ],
+    publishedAt: "2026-12-15",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/real-estate-price-to-rent-analysis-chart.webp",
+    gallery: [
+      {
+        url: "/blog/dubai-marina-palm-jumeirah-aerial.webp",
+        alt: "Aerial view of Dubai Marina skyscrapers and Palm Jumeirah waterfront",
+        credit: "Nelemson G",
+        sourceUrl: "https://www.pexels.com/photo/aerial-view-of-dubai-marina-and-palm-jumeirah-29763202/",
+      },
+      {
+        url: "/blog/miami-downtown-skyline-waterfront-night.webp",
+        alt: "Downtown Miami skyline and Brickell waterfront illuminated at night",
+        credit: "Alain Garcia",
+        sourceUrl: "https://www.pexels.com/photo/downtown-miami-19704820/",
+      },
+    ],
+    citations: [
+      {
+        label: "Polarius Real Estate - Bali real estate market insights 2026: short-term managed villas in Canggu and Seminyak achieve gross yields of 8 to 14 percent; long-term leases yield 4.5 to 7 percent. Tier 2: Bali property market report.",
+        url: "https://polariusrealestate.com/en/market/bali-real-estate-market-insights-2026",
+      },
+      {
+        label: "Bali Home Immo - Bali property market H1 2026: REID transaction data shows median villa price at IDR 5.27 billion (approximately USD 316,000), up 3.1% year-on-year. Tier 2: Bali agency market report.",
+        url: "https://bali-home-immo.com/blog/bali-property-market-h1-2026",
+      },
+      {
+        label: "Dubai Land Department - Annual Data Review 2025: villa gross yields averaged 4.67 to 4.8 percent; apartments averaged 7.0 percent. Tier 1: official Dubai government real estate data.",
+        url: "https://dubailand.gov.ae/media/gpzjz0se/dubai-real-estate-market-annual-data-review-2025-english.pdf",
+      },
+      {
+        label: "Stacker (citing Redfin and Zumper, Q4 2024 and January 2025) - Price-to-rent ratios across 52 US cities: Miami at 15.8, San Jose above 41, Denver near 35. General market data.",
+        url: "https://stacker.com/stories/real-estate/price-rent-ratio-52-cities",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
