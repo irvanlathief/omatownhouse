@@ -9219,4 +9219,82 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "jimbaran-vs-uluwatu-property-investment",
+    title: "Jimbaran vs Uluwatu for Property Investment in Bali",
+    category: "location",
+    imageUrl: null,
+    sortOrder: 142,
+    metaDescription: "Jimbaran vs Uluwatu for Bali property investment: airport proximity, demand drivers, price levels, and which area suits which type of foreign buyer.",
+    body: `<p>Jimbaran and Uluwatu both sit on the Bukit Peninsula in Badung Regency, but they serve different buyers. Jimbaran is about 7 to 10 km from Ngurah Rai Airport, roughly 15 to 20 minutes by car. Uluwatu is around 18 to 25 km from the airport and 30 to 45 minutes away depending on traffic and route. For short-stay guests and business travelers, that difference matters.</p><p>The two areas draw different guests, and that shapes the investment case. Jimbaran is known for its calm bay, the seafood restaurants lining the beach, and large resort compounds including the <a href="https://www.fourseasons.com/jimbaranbay/" data-external="true">Four Seasons</a>, Ayana, and Belmond Jimbaran Puri. The renter profile leans toward families, honeymooning couples, and business visitors who want fast airport access and an established resort environment. Uluwatu is different: clifftop temple, surf breaks at Padang Padang and Bingin, and a younger demographic seeking boutique villas with ocean views. Surf tourism drives a steady flow of repeat visitors and helps occupancy hold up in shoulder months.</p><p>On prices, Uluwatu listings generally sit above Jimbaran at the entry level, reflecting the premium buyers pay for cliff views and surf access. Active listing inventories at <a href="https://www.exotiqproperty.com/property-for-sale/uluwatu" data-external="true">Exotiq Property</a> show leasehold options in both areas, with <a href="https://www.exotiqproperty.com/property-for-sale/jimbaran" data-external="true">Jimbaran</a> tending toward larger resort-compound plots and established freehold land while Uluwatu has a wider range of leasehold villa products at various price points.</p><p>Infrastructure in Jimbaran is more developed, with the main Jalan Uluwatu connecting to the airport expressway. Roads to Uluwatu's coastal pockets (Bingin, Padang Padang, Suluban) have improved significantly, but some lanes are narrow and can back up at peak times. Jimbaran's more established zone also means less greenfield villa development happening around existing compounds, while Uluwatu still has active new villa projects under construction.</p><p>For a foreign buyer comparing the two, the core question is what type of guest you want to attract. If you are targeting the premium family or couples market with airport convenience and an established resort atmosphere, Jimbaran is the stronger fit. If you want to tap the surf and lifestyle market and are comfortable with a longer airport transfer, Uluwatu's cliff-view villas draw consistent demand. Neither area guarantees a specific return, and rental yields vary with villa type, management company, and seasonality. This is not financial advice.</p>`,
+    venues: [
+      {
+        name: "Jimbaran Bay",
+        distance: "7-10 km from airport",
+        coords: "-8.7897,115.1697",
+        url: "https://maps.google.com/?q=Jimbaran+Bay+Bali",
+      },
+      {
+        name: "Pura Luhur Uluwatu",
+        distance: "18-25 km from airport",
+        coords: "-8.8296,115.0880",
+        url: "https://maps.google.com/?q=Uluwatu+Temple+Bali",
+      },
+      {
+        name: "Ngurah Rai Airport (DPS)",
+        distance: "15-20 min from Jimbaran",
+        coords: "-8.7467,115.1667",
+        url: "https://ngurahraiairport.com/",
+      },
+    ],
+    faq: [
+      {
+        question: "Are Jimbaran or Uluwatu rental yields higher for villa investors?",
+        answer: "Both areas produce gross rental yields broadly in the same range typical of south Bali, but the demand profile differs. Uluwatu draws more consistent bookings from surf tourism, which helps occupancy in shoulder months. Jimbaran properties within resort compounds can achieve higher nightly rates for premium guests but may carry higher entry prices. Net returns depend heavily on villa type, management company, and seasonal occupancy. These are market ranges, not guaranteed returns.",
+      },
+      {
+        question: "How do land prices in Jimbaran compare to Uluwatu?",
+        answer: "Uluwatu clifftop land with direct ocean views typically commands a premium over comparable Jimbaran plots, reflecting the demand for cliff-facing villas. Jimbaran has a wide range of price points from smaller plots near the beach to large resort-compound land. Both areas carry active listing inventories through established Bali agencies, but specific asking prices move with the market and remaining lease terms.",
+      },
+      {
+        question: "Which area has better infrastructure: Jimbaran or Uluwatu?",
+        answer: "Jimbaran has the edge. It is 7 to 10 km from Ngurah Rai Airport and sits on the Jalan Uluwatu expressway corridor. Uluwatu's coastal pockets are roughly 18 to 25 km from the airport, and some access roads to Bingin, Padang Padang, and Suluban beach areas are narrow and prone to congestion at peak times.",
+      },
+    ],
+    publishedAt: "2026-12-16",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/uluwatu-temple-sunset-aerial-bali.webp",
+    gallery: [
+      {
+        url: "/blog/jimbaran-beach-aerial-bali.webp",
+        alt: "Aerial view of Jimbaran Bay beach in south Bali with colorful umbrellas and calm coastal waters",
+        credit: "Tom Fisk / Pexels",
+        sourceUrl: "https://www.pexels.com/photo/36284645/",
+      },
+      {
+        url: "/blog/bali-bukit-peninsula-cliff-coastline.webp",
+        alt: "Uluwatu temple and resort structures perched on the limestone cliffs of the Bukit Peninsula in Bali",
+        credit: "Tom Fisk / Pexels",
+        sourceUrl: "https://www.pexels.com/photo/34690741/",
+      },
+    ],
+    citations: [
+      {
+        label: "Exotiq Property - Uluwatu property listings: active villa and leasehold inventory on the Bukit Peninsula, Badung Regency. Tier 2: established Bali real estate agency.",
+        url: "https://www.exotiqproperty.com/property-for-sale/uluwatu",
+      },
+      {
+        label: "Exotiq Property - Jimbaran property listings: active villa and land inventory in Jimbaran, south Badung. Tier 2: established Bali real estate agency.",
+        url: "https://www.exotiqproperty.com/property-for-sale/jimbaran",
+      },
+      {
+        label: "Four Seasons Jimbaran Bay - Getting here: hotel confirms approximately 10 km and 20 minutes from Ngurah Rai International Airport to Jimbaran Bay. Named resort reference for airport distance.",
+        url: "https://www.fourseasons.com/jimbaranbay/getting-here/",
+      },
+    ],
+    showMap: true,
+    mapCoords: "-8.810,115.130",
+    layoutVariant: "map",
+  },
 ];
