@@ -3339,7 +3339,7 @@
     },
     {
       "id": "jimbaran-vs-uluwatu-property-investment",
-      "status": "drafting",
+      "status": "published",
       "priority": 132,
       "theme": "location",
       "atpType": "vs",
@@ -3359,8 +3359,8 @@
       "category": "location",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-16",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/202"
     },
     {
       "id": "bali-property-crowdfunding-tokenization",
