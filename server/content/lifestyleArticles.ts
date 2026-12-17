@@ -9297,4 +9297,68 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     mapCoords: "-8.810,115.130",
     layoutVariant: "map",
   },
+  {
+    slug: "bali-property-crowdfunding-tokenization",
+    title: "Bali Property Crowdfunding and Tokenization Guide",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 143,
+    metaDescription: "Foreign investors can access Bali property through OJK-regulated crowdfunding and tokenization platforms. Here is what the legal structure means in practice.",
+    body: `<p>Yes, foreign investors can access Bali real estate returns through regulated crowdfunding and property tokenization platforms available in Indonesia today. Indonesia's financial regulator OJK introduced POJK 17/2025 to govern securities crowdfunding, replacing POJK 57/2020 with updated investor protections and issuer limits effective July 2025.</p>
+
+<p>In November 2025, GORO became the first company to pass OJK's property tokenization regulatory sandbox, receiving approval under OJK letters S-527/IK.01/2025 and S-528/IK.01/2025. GORO issues digital tokens representing contractual benefit rights on Indonesian real estate, including Bali villas, with entry points from USD 1. Tokens can be traded peer-to-peer on the platform after the offering period closes.</p>
+
+<p>The legal distinction matters: property tokens represent benefit rights, not land titles. That structure sidesteps Indonesia's foreign land ownership restrictions without requiring a PT PMA company or Hak Pakai arrangement. The trade-off is that exit liquidity depends on secondary market activity on the platform rather than a bilateral property sale.</p>
+
+<p>Indonesia also has Dana Investasi Real Estat (DIRE), a pooled real estate fund structure governed by OJK Regulation 64/POJK.04/2017. DIRE units trade on the Indonesia Stock Exchange and are accessible to foreign investors through a standard brokerage account, covering a mix of commercial and residential assets.</p>
+
+<p>Compared to fractional real estate platforms operating in the US or Dubai, the Indonesian market is at an early stage. Platforms approved through OJK's sandbox have passed regulatory scrutiny, which is a meaningful baseline, but a dedicated national tokenization law beyond the sandbox framework is still under development as of late 2025. Investors should verify each platform's current OJK registration status before committing capital. Projected returns on any platform are estimates, not guarantees; this article is not investment advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Is tokenized Bali property ownership legal and recognized in Indonesia?",
+        answer: "Yes, within the OJK regulatory framework. Property tokens represent contractual benefit rights, not land titles, so they do not conflict with Indonesia's foreign land ownership restrictions. Platforms must hold OJK registration or sandbox approval. GORO was the first participant to pass OJK's property tokenization sandbox in November 2025, under letters S-527/IK.01/2025 and S-528/IK.01/2025.",
+      },
+      {
+        question: "How does crowdfunded Bali property investment differ from buying a villa outright?",
+        answer: "With a villa purchase you acquire a land right such as leasehold or Hak Pakai directly, giving you physical use and control of the property. With tokens or DIRE units you hold a financial instrument. Entry costs are far lower and no PT PMA structure is needed, but you have no right of occupancy and your exit depends on secondary market liquidity rather than selling the property itself.",
+      },
+    ],
+    publishedAt: "2026-12-17",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/property-crowdfunding-mobile-app-investor.webp",
+    gallery: [
+      {
+        url: "/blog/bali-villa-aerial-greenery-tabanan.webp",
+        alt: "Aerial view of a Bali villa resort compound with traditional red-tiled roofs, lush tropical greenery and a shared pool in Tabanan",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/",
+      },
+      {
+        url: "/blog/indonesia-luxury-villas-banten-aerial.webp",
+        alt: "Aerial view of a luxury villa complex in Indonesia with private pools surrounded by tropical gardens",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/",
+      },
+    ],
+    citations: [
+      {
+        label: "Allen and Gledhill (Indonesia) - OJK issues POJK 17/2025 on Securities Crowdfunding, replacing POJK 57/2020, effective July 25, 2025. Tier 2: international law firm with Indonesia practice.",
+        url: "https://www.allenandgledhill.com/id/knowledge-hub",
+      },
+      {
+        label: "OJK (Otoritas Jasa Keuangan) - Regulatory Sandbox list: GORO entities listed as Passed under property tokenization sandbox, approval letters S-527/IK.01/2025 and S-528/IK.01/2025 dated November 5, 2025. Tier 1: Indonesian financial regulator.",
+        url: "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Sandbox-Regulasi-OJK.aspx",
+      },
+      {
+        label: "OJK Regulation 64/POJK.04/2017 - Dana Investasi Real Estat Berbentuk Kontrak Investasi Kolektif (DIRE): governs real estate investment funds listed on the Indonesia Stock Exchange. Tier 1: Indonesian financial regulator.",
+        url: "https://ojk.go.id/id/kanal/pasar-modal/regulasi/peraturan-ojk/Pages/Peraturan-OJK-Nomor-64-POJK.04-2017.aspx",
+      },
+      {
+        label: "Chambers and Partners - Fintech 2026 Indonesia chapter: notes dedicated national tokenization regulation beyond the OJK sandbox framework is still under development. Tier 2: international legal directory.",
+        url: "https://chambers.com/guides/fintech/indonesia",
+      },
+    ],
+  },
 ];
