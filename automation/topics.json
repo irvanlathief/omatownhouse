@@ -3364,7 +3364,7 @@
     },
     {
       "id": "bali-property-crowdfunding-tokenization",
-      "status": "drafting",
+      "status": "published",
       "priority": 133,
       "theme": "investment",
       "atpType": "can",
@@ -3384,8 +3384,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
-      "prUrl": null
+      "publishedAt": "2026-12-17",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/204"
     },
     {
       "id": "bali-off-plan-international-payment-guide",
