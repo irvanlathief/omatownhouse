@@ -9297,4 +9297,69 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     mapCoords: "-8.810,115.130",
     layoutVariant: "map",
   },
+  {
+    slug: "bali-property-crowdfunding-tokenization",
+    title: "Bali Property Crowdfunding and Tokenization Explained",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 143,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-18",
+    metaDescription:
+      "Can foreigners invest in Bali property through crowdfunding or tokenized real estate? What Indonesian rules allow today and what to check before you wire money.",
+    body: `<p>Not in the way most investors imagine. Indonesia has a regulated securities crowdfunding regime, but it is built for Indonesian businesses raising money for projects inside Indonesia. We found no public rule that creates a recognised way for a US or UAE buyer to hold a tokenized slice of a Bali villa.</p><p>Start with crowdfunding. OJK, the financial regulator, replaced its 2020 crowdfunding rule with Regulation 17 of 2025, which took effect on 25 July 2025. Under it the issuer is an Indonesian business entity, and the money raised has to finance projects or business activity in Indonesia. So what you buy on a licensed platform is a security in a company. It is not a land title, and it is not a deed to a unit.</p><p>Tokenization sits in a different box. OJK took over supervision of digital financial assets, including crypto, from the trade ministry's Bappebti on 10 January 2025, under OJK Regulation 27 of 2024. Law firm commentary describes that framework as covering trading, not the initial offering of tokens. A token is only a claim on something else. It cannot be stronger than the land right underneath it.</p><p>That land right is the real constraint. Foreigners cannot hold Hak Milik, the full freehold title, and the usual routes are Hak Pakai, a long <a href="/blog/freehold-vs-leasehold-bali">leasehold</a>, or a PT PMA company. Any fractional product has to sit on one of those, and the platform should be able to show you which.</p><p>Before you commit money, ask which Indonesian entity issues the instrument and whether it is OJK licensed. Ask who holds the land right and in whose name. Find out whether a working exit market exists, what the fees are and what happens if the platform fails. And have a lawyer you chose read the documents.</p><p>If you are used to US or Dubai platforms, do not assume the same investor-protection layer exists here. Direct purchase of a named unit, covered in our guide to <a href="/blog/what-is-off-plan-property-bali">off-plan property in Bali</a>, gives you a contract and a unit you can inspect. We have not quoted yields for crowdfunded Bali products because we could not find audited, independent figures. This is general information, not financial or legal advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "What platforms offer fractional or crowdfunded Bali property investment?",
+        answer:
+          "Some online operators market fractional Bali villa stakes, but we did not find an OJK-licensed platform that lets a foreign investor hold a recognised fractional title to a specific Bali property. Licensed securities crowdfunding in Indonesia is for Indonesian business issuers raising funds for projects in Indonesia. Check any operator's licence on OJK's register and ask a lawyer to read the documents.",
+      },
+      {
+        question: "Is tokenized Bali property ownership legal and recognized in Indonesia?",
+        answer:
+          "We could not find a rule that recognises token holding as ownership of Bali land. OJK now supervises digital financial assets, but commentary describes the framework as covering trading rather than initial offerings. A token also cannot give a foreigner more than the underlying land right allows, and foreigners cannot hold Hak Milik freehold.",
+      },
+      {
+        question: "How do crowdfunded Bali villa returns compare to direct ownership yields?",
+        answer:
+          "We have no reliable, independent return data for crowdfunded Bali products, so we do not quote a figure. Platform fees, a possible lack of an exit market and the fact that you hold a security rather than the villa all change the risk. Treat any advertised yield as a marketing claim until audited accounts back it. This is not financial advice.",
+      },
+    ],
+    heroImage: "/blog/laptop-phone-investing-app-trading-charts.webp",
+    gallery: [
+      {
+        url: "/blog/bitcoin-coin-phone-price-chart-digital-assets.webp",
+        alt: "Gold bitcoin coin resting on a smartphone that shows a volatile price chart, representing tokenized digital assets",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/5980866/",
+      },
+      {
+        url: "/blog/magnifying-glass-financial-charts-due-diligence.webp",
+        alt: "Magnifying glass over printed financial charts on a desk, representing due diligence on an investment platform",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/6801648/",
+      },
+    ],
+    citations: [
+      {
+        label: "Allen & Gledhill - Securities crowdfunding in Indonesia: obligations for issuers, platform operators and investors (OJK Regulation 17 of 2025). Tier 2: law firm.",
+        url: "https://www.allenandgledhill.com/publication/articles/31216/securities-crowdfunding-in-obligations-for-issuers-platform-operators-and-investors",
+      },
+      {
+        label: "OJK - Bappebti transfers regulation and supervision of digital financial assets and crypto assets to OJK and Bank Indonesia. Tier 1: regulator press release.",
+        url: "https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/Bappebti-Transfers-Regulation-and-Supervision-Duties-on-Digital-Financial-Assets-Crypto-Assets-and-Derivatives-to-OJK-BI.aspx",
+      },
+      {
+        label: "Allen & Gledhill - Financial Services Authority sets out framework for trading of digital financial assets (OJK Regulation 27 of 2024). Tier 2: law firm.",
+        url: "https://www.allenandgledhill.com/publication/articles/29790/financial-services-authority-sets-out-framework-for-trading-of-digital-financial-assets-in-new-regulation",
+      },
+      {
+        label: "Emerhub - Buying property in Bali as a foreigner: Hak Milik restriction and Hak Pakai, leasehold and PT PMA routes. Tier 2: expat legal and company-setup firm.",
+        url: "https://emerhub.com/bali/buying-property-in-bali-as-foreigner/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
