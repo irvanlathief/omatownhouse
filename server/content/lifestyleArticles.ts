@@ -9362,4 +9362,73 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-off-plan-international-payment-guide",
+    title: "How to Pay for a Bali Off-Plan Villa from the US or UAE",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 144,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-19",
+    metaDescription:
+      "How to make an international wire transfer for Bali property safely from the US or UAE: verify the payee, match the contract, and budget for currency costs.",
+    body: `<p>Pay by bank wire into an account that your lawyer and the developer's notary have both confirmed in writing, and check that account by phone before every transfer. That one habit protects you from the most common way large property payments go wrong, which is fraud on the payment instructions rather than on the villa itself.</p><p>The risk is real on the US side. The FBI's Internet Crime Complaint Center reported a 27% rise in business email compromise complaints with a real estate link between 2020 and 2022. In these cases a criminal watches an email thread and then sends "updated" bank details that look like they came from the seller, agent or title company. A cross-border off-plan deal has the same weak point, and a stage payment is often large enough to be worth the effort.</p><p>So build a short routine. Get the beneficiary name, bank and account number from the signed contract, which you should have reviewed with your own lawyer (see our guide to the <a href="/blog/ppjb-contract-bali-off-plan-explained">PPJB contract</a>). Call a number you already trust, not one in an email, and confirm the details. Treat any later change of account as a red flag until it is confirmed the same way. Ask the notary or PPAT, the land deed official, to confirm the payee and payment purpose before you release funds.</p><p>Then look at currency. Bank Indonesia requires the rupiah for transactions inside Indonesia, with listed exemptions, so ask the developer's lawyer how the price, the contract currency and the receiving account fit together. Your bank and the receiving bank may each charge a fee, and the exchange rate they apply can cost more than the headline fee, so get a quote from your bank before the transfer date. Our note on the <a href="/blog/usd-idr-exchange-rate-bali-property">USD to IDR rate</a> covers the currency risk over a build.</p><p>Keep every wire receipt and the matching invoice. Your PPAT, a lender or a tax adviser may ask how the funds reached Indonesia. Tie each payment to a milestone in the contract, as described in our piece on <a href="/blog/bali-off-plan-deposit-protection">deposit protection</a>. If you think you sent money to the wrong account, call your bank at once and ask for a recall, then report it to the IC3. This is general information, not financial or legal advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "What international payment methods do Bali developers accept for off-plan purchases?",
+        answer:
+          "A bank wire to the account named in the signed contract is the usual route. Terms differ by developer, and Bank Indonesia requires the rupiah for transactions within Indonesia with listed exemptions, so ask the developer's lawyer which currency and which receiving bank account the contract specifies. We did not find a published list of accepted methods, so confirm it in writing.",
+      },
+      {
+        question: "How do I protect a large wire transfer to a Bali developer from fraud?",
+        answer:
+          "Confirm the beneficiary name and account number against the signed contract, then verify them by phone using a number you already trust. Ask the notary or PPAT to confirm the payee and purpose. Treat any emailed change of bank details as suspicious. If a wire goes wrong, contact your bank straight away to request a recall and report it to the FBI's IC3 if you are in the US.",
+      },
+      {
+        question: "Are there currency conversion costs I should budget when paying for Bali off-plan from the US or UAE?",
+        answer:
+          "Yes. Expect a sending bank fee, possible intermediary and receiving bank fees, and an exchange rate margin that can matter more than the fee. We have no reliable standard figure, so ask your bank for a written quote in advance and compare it with the mid-market rate. This is not financial advice.",
+      },
+    ],
+    heroImage: "/blog/wire-transfer-papers-calculator-usd-cash.webp",
+    gallery: [
+      {
+        url: "/blog/bank-office-tower-facade-security-camera.webp",
+        alt: "Facade of a dark blue office tower with lit windows and a security camera, representing bank compliance checks on a large transfer",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/2497641/",
+      },
+      {
+        url: "/blog/glass-financial-tower-cloudy-sky.webp",
+        alt: "Glass financial tower seen from below against a cloudy sky, representing the banks that send and receive an international wire",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/2467163/",
+      },
+    ],
+    citations: [
+      {
+        label: "FBI Internet Crime Complaint Center - Business Email Compromise: The $50 Billion Scam (PSA230609), including the 27% rise in real estate related complaints 2020 to 2022. Tier 1: US government.",
+        url: "https://www.ic3.gov/PSA/2023/PSA230609",
+      },
+      {
+        label: "FBI - Congressional report on business email compromise and real estate wire fraud (FY 2022). Tier 1: US government.",
+        url: "https://www.fbi.gov/file-repository/fy-2022-fbi-congressional-report-business-email-compromise-and-real-estate-wire-fraud-111422.pdf",
+      },
+      {
+        label: "Bank Indonesia - Circular Letter 17/11/DKSP on mandatory use of the rupiah within Indonesia. Tier 1: central bank.",
+        url: "https://www.bi.go.id/en/publikasi/peraturan/pages/se_171115.aspx",
+      },
+      {
+        label: "Clifford Chance - Bank Indonesia mandates the use of rupiah in financial transactions in Indonesia. Tier 2: international law firm.",
+        url: "https://cliffordchance.com/briefings/2015/05/bank_indonesia_mandatestheuseofrupiahi.html",
+      },
+      {
+        label: "Expatica - International money transfer for property in Indonesia: confirm payee, account and purpose with the PPAT, check intermediary fees and FX handling. Tier 3: expat publication, used for practical guidance only.",
+        url: "https://www.expatica.com/id/housing/budget/international-money-transfer-for-property-indonesia-2174495/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
