@@ -3389,7 +3389,7 @@
     },
     {
       "id": "bali-off-plan-international-payment-guide",
-      "status": "pending",
+      "status": "published",
       "priority": 134,
       "theme": "off-plan",
       "atpType": "how",
@@ -3409,7 +3409,7 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": null,
+      "publishedAt": "2026-12-19",
       "prUrl": null
     }
   ]
