@@ -3411,6 +3411,231 @@
       "suggestedVenues": [],
       "publishedAt": "2026-12-19",
       "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/206"
+    },
+    {
+      "id": "bali-pbjt-hotel-tax-villa-owners",
+      "status": "pending",
+      "priority": 135,
+      "theme": "tax",
+      "atpType": "do",
+      "primaryQuestion": "Do Bali villa owners have to collect and pay the local hotel tax (PBJT) on short-term rentals?",
+      "targetKeywords": [
+        "Bali villa hotel tax",
+        "PBJT villa Bali",
+        "Bali accommodation tax rental"
+      ],
+      "relatedQuestions": [
+        "What rate does Tabanan charge on villa stays?",
+        "Does Airbnb collect hotel tax in Bali?",
+        "Does a foreign owner need a local tax number (NPWPD)?"
+      ],
+      "proposedSlug": "bali-villa-hotel-tax-pbjt-owners",
+      "proposedTitle": "Bali Villa Hotel Tax (PBJT) for Rental Owners",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-vs-florida-property",
+      "status": "pending",
+      "priority": 136,
+      "theme": "investment",
+      "atpType": "vs",
+      "primaryQuestion": "Bali vs Florida vacation rental property, which is the better investment for a US buyer?",
+      "targetKeywords": [
+        "Bali vs Florida rental property",
+        "Florida vs Bali vacation rental yield",
+        "US investor Bali villa"
+      ],
+      "relatedQuestions": [
+        "How do Florida and Bali rental yields compare after costs?",
+        "Can a US buyer own freehold in Bali like in Florida?",
+        "How do property taxes compare between Florida and Bali?"
+      ],
+      "proposedSlug": "bali-vs-florida-vacation-rental-investment",
+      "proposedTitle": "Bali vs Florida Vacation Rental Investment",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "self-directed-ira-bali-property",
+      "status": "pending",
+      "priority": 137,
+      "theme": "tax",
+      "atpType": "can",
+      "primaryQuestion": "Can a US investor buy Bali property with a self-directed IRA?",
+      "targetKeywords": [
+        "self-directed IRA Bali property",
+        "IRA foreign real estate Indonesia",
+        "401k buy overseas villa"
+      ],
+      "relatedQuestions": [
+        "Can an IRA own Indonesian leasehold?",
+        "Can you use an IRA-owned villa personally?",
+        "What are the prohibited transaction rules?"
+      ],
+      "proposedSlug": "self-directed-ira-bali-property-us-investors",
+      "proposedTitle": "Can a Self-Directed IRA Buy Bali Property?",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "uae-resident-bali-rental-income-tax",
+      "status": "pending",
+      "priority": 138,
+      "theme": "tax",
+      "atpType": "how",
+      "primaryQuestion": "How is Bali rental income taxed for a UAE resident, and is anything due in the UAE?",
+      "targetKeywords": [
+        "UAE resident Bali rental tax",
+        "Dubai investor Bali property tax",
+        "Indonesia UAE tax treaty property"
+      ],
+      "relatedQuestions": [
+        "Does the UAE tax foreign rental income?",
+        "What does Indonesia withhold on a UAE owner?",
+        "Do I need a tax residency certificate?"
+      ],
+      "proposedSlug": "uae-resident-bali-rental-income-tax",
+      "proposedTitle": "Bali Rental Income Tax for UAE Residents",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "bali-leasehold-remaining-term-resale-value",
+      "status": "pending",
+      "priority": 139,
+      "theme": "foreign-ownership",
+      "atpType": "how",
+      "primaryQuestion": "How does the remaining lease term affect the resale value of a Bali leasehold villa?",
+      "targetKeywords": [
+        "Bali leasehold resale value",
+        "remaining lease term Bali",
+        "sell leasehold villa Bali"
+      ],
+      "relatedQuestions": [
+        "What lease length do buyers want at resale?",
+        "Does an extension option raise the price?",
+        "How is a leasehold valued in its last 10 years?"
+      ],
+      "proposedSlug": "bali-leasehold-remaining-term-resale-value",
+      "proposedTitle": "Bali Leasehold Remaining Term and Resale Value",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "verify-land-certificate-bpn-bali",
+      "status": "pending",
+      "priority": 140,
+      "theme": "due-diligence",
+      "atpType": "how",
+      "primaryQuestion": "How do you verify a Bali land certificate with BPN before paying a deposit?",
+      "targetKeywords": [
+        "verify land certificate Bali",
+        "BPN land check Bali",
+        "Sentuh Tanahku foreigner"
+      ],
+      "relatedQuestions": [
+        "What does the BHUMI portal show and not show?",
+        "What does a PPAT title check cover?",
+        "What are red flags on a certificate?"
+      ],
+      "proposedSlug": "verify-land-certificate-bpn-bali",
+      "proposedTitle": "How to Verify a Bali Land Certificate",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "tabanan-infrastructure-roads-access",
+      "status": "pending",
+      "priority": 141,
+      "theme": "location",
+      "atpType": "what",
+      "primaryQuestion": "What road and infrastructure projects affect access to Tabanan and Kaba Kaba?",
+      "targetKeywords": [
+        "Tabanan infrastructure",
+        "Gilimanuk Mengwi toll road",
+        "Kaba Kaba access Canggu"
+      ],
+      "relatedQuestions": [
+        "How long is the drive from Kaba Kaba to Canggu and the airport?",
+        "Will new roads change land values?",
+        "What is the status of Bali toll projects?"
+      ],
+      "proposedSlug": "tabanan-infrastructure-roads-property-access",
+      "proposedTitle": "Tabanan Roads and Infrastructure for Property Buyers",
+      "category": "location",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "us-estate-tax-bali-property",
+      "status": "pending",
+      "priority": 142,
+      "theme": "tax",
+      "atpType": "what",
+      "primaryQuestion": "Does US estate tax apply to a Bali villa owned by a US citizen?",
+      "targetKeywords": [
+        "US estate tax foreign property",
+        "US citizen Bali villa inheritance",
+        "worldwide estate Bali"
+      ],
+      "relatedQuestions": [
+        "Are foreign assets counted in the US estate?",
+        "Does Indonesia tax inheritance of property?",
+        "Is there a US Indonesia estate treaty?"
+      ],
+      "proposedSlug": "us-estate-tax-bali-property-us-citizens",
+      "proposedTitle": "US Estate Tax and a Bali Villa",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
+    },
+    {
+      "id": "aed-idr-currency-uae-investors",
+      "status": "pending",
+      "priority": 143,
+      "theme": "investment",
+      "atpType": "how",
+      "primaryQuestion": "How does the AED to IDR exchange rate affect a Dubai-based Bali property investor?",
+      "targetKeywords": [
+        "AED IDR Bali property",
+        "UAE investor currency risk Bali",
+        "dirham rupiah investment"
+      ],
+      "relatedQuestions": [
+        "Does the dirham peg to the dollar help?",
+        "How do I hedge rupiah risk on stage payments?",
+        "What does the rupiah do to rental income in AED?"
+      ],
+      "proposedSlug": "aed-idr-exchange-rate-uae-bali-investors",
+      "proposedTitle": "AED to IDR: Currency Risk for UAE Bali Investors",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": [],
+      "publishedAt": null,
+      "prUrl": null
     }
   ]
 }
