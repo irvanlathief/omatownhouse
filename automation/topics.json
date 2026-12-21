@@ -3411,6 +3411,236 @@
       "suggestedVenues": [],
       "publishedAt": "2026-12-19",
       "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/206"
+    },
+    {
+      "id": "us-1031-exchange-bali-property",
+      "status": "pending",
+      "priority": 135,
+      "theme": "tax",
+      "atpType": "can",
+      "primaryQuestion": "Can a US investor use a 1031 exchange to buy Bali property?",
+      "targetKeywords": [
+        "1031 exchange Bali",
+        "1031 exchange foreign property",
+        "defer capital gains Bali villa"
+      ],
+      "relatedQuestions": [
+        "Does foreign real estate count as like-kind for a 1031 exchange?",
+        "What are the alternatives to defer US capital gains when investing abroad?",
+        "Can I sell a US rental and put the proceeds into Bali?"
+      ],
+      "proposedSlug": "1031-exchange-bali-property-us-investors",
+      "proposedTitle": "Can You Use a 1031 Exchange to Buy Bali Property?",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "self-directed-ira-bali-property",
+      "status": "pending",
+      "priority": 136,
+      "theme": "tax",
+      "atpType": "can",
+      "primaryQuestion": "Can I buy Bali property with a self-directed IRA?",
+      "targetKeywords": [
+        "self-directed IRA foreign real estate",
+        "IRA Bali property",
+        "solo 401k foreign property"
+      ],
+      "relatedQuestions": [
+        "Are foreign properties allowed in a self-directed IRA?",
+        "What are the prohibited transactions for IRA real estate?",
+        "Can I use a personal villa if my IRA owns it?"
+      ],
+      "proposedSlug": "self-directed-ira-bali-property",
+      "proposedTitle": "Can a Self-Directed IRA Buy Bali Property?",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "fbar-fatca-bali-property-us-owners",
+      "status": "pending",
+      "priority": 137,
+      "theme": "tax",
+      "atpType": "do",
+      "primaryQuestion": "Do US owners of Bali property need to file an FBAR or Form 8938?",
+      "targetKeywords": [
+        "FBAR Indonesia bank account",
+        "Form 8938 foreign property",
+        "FATCA Bali property owner"
+      ],
+      "relatedQuestions": [
+        "Is foreign real estate itself reportable on Form 8938?",
+        "When does an Indonesian bank account trigger an FBAR?",
+        "What are the penalties for missing FBAR?"
+      ],
+      "proposedSlug": "fbar-form-8938-us-owners-bali-property",
+      "proposedTitle": "FBAR and Form 8938 for US Owners of Bali Property",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "uae-resident-tax-bali-rental-income",
+      "status": "pending",
+      "priority": 138,
+      "theme": "tax",
+      "atpType": "do",
+      "primaryQuestion": "Do UAE residents pay tax on Bali rental income?",
+      "targetKeywords": [
+        "UAE resident Bali rental income tax",
+        "Dubai investor Bali property tax",
+        "UAE Indonesia double tax treaty"
+      ],
+      "relatedQuestions": [
+        "Does the UAE tax foreign rental income for individuals?",
+        "Does the UAE-Indonesia tax treaty apply to rental income?",
+        "Do I still file in Indonesia if I live in Dubai?"
+      ],
+      "proposedSlug": "uae-residents-tax-bali-rental-income",
+      "proposedTitle": "Do UAE Residents Pay Tax on Bali Rental Income?",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "dubai-escrow-vs-bali-off-plan-protection",
+      "status": "pending",
+      "priority": 139,
+      "theme": "off-plan",
+      "atpType": "vs",
+      "primaryQuestion": "How does Dubai's escrow protection for off-plan buyers compare to Bali?",
+      "targetKeywords": [
+        "Dubai escrow off-plan vs Bali",
+        "RERA off-plan protection",
+        "off-plan buyer protection Bali"
+      ],
+      "relatedQuestions": [
+        "Does Bali have an escrow requirement for off-plan sales?",
+        "What does Dubai's Law No. 8 of 2007 require of developers?",
+        "How can a Bali buyer replicate escrow protection?"
+      ],
+      "proposedSlug": "dubai-escrow-vs-bali-off-plan-buyer-protection",
+      "proposedTitle": "Dubai Escrow vs Bali Off-Plan Buyer Protection",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "bali-vs-florida-vacation-rental",
+      "status": "pending",
+      "priority": 140,
+      "theme": "investment",
+      "atpType": "vs",
+      "primaryQuestion": "Bali vs Florida for vacation rental investment: how do they compare for a US investor?",
+      "targetKeywords": [
+        "Bali vs Florida vacation rental",
+        "Bali villa vs Florida condo investment",
+        "overseas vacation rental US investor"
+      ],
+      "relatedQuestions": [
+        "How do US short-term rental rules compare to Bali?",
+        "Which has lower entry cost?",
+        "How do taxes differ for a US owner?"
+      ],
+      "proposedSlug": "bali-vs-florida-vacation-rental-investment",
+      "proposedTitle": "Bali vs Florida Vacation Rental Investment",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "bali-vs-georgia-tbilisi-property",
+      "status": "pending",
+      "priority": 141,
+      "theme": "investment",
+      "atpType": "vs",
+      "primaryQuestion": "Bali vs Georgia (Tbilisi) for foreign property investors: how do they compare?",
+      "targetKeywords": [
+        "Bali vs Georgia property",
+        "Tbilisi vs Bali investment",
+        "Georgia real estate foreigners"
+      ],
+      "relatedQuestions": [
+        "Can foreigners own freehold land in Georgia?",
+        "How do yields compare?",
+        "Which is easier for a UAE-based buyer?"
+      ],
+      "proposedSlug": "bali-vs-georgia-tbilisi-property-investment",
+      "proposedTitle": "Bali vs Georgia Property Investment Compared",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "bali-villa-seasonality-high-low-season",
+      "status": "pending",
+      "priority": 142,
+      "theme": "investment",
+      "atpType": "when",
+      "primaryQuestion": "How does seasonality affect Bali villa rental income through the year?",
+      "targetKeywords": [
+        "Bali high season low season",
+        "Bali villa seasonality",
+        "Bali tourist arrivals by month"
+      ],
+      "relatedQuestions": [
+        "Which months are high season in Bali?",
+        "How should I price a villa in the rainy season?",
+        "What do BPS monthly arrivals show?"
+      ],
+      "proposedSlug": "bali-villa-seasonality-rental-income",
+      "proposedTitle": "Bali Villa Seasonality and Rental Income",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "bali-property-scam-red-flags",
+      "status": "pending",
+      "priority": 143,
+      "theme": "due-diligence",
+      "atpType": "what",
+      "primaryQuestion": "What are the common red flags and scams in Bali property for foreign buyers?",
+      "targetKeywords": [
+        "Bali property scams",
+        "Bali real estate red flags",
+        "Bali developer fraud"
+      ],
+      "relatedQuestions": [
+        "How do I verify a Bali land certificate?",
+        "Are nominee deals a red flag?",
+        "Who do I report property fraud to?"
+      ],
+      "proposedSlug": "bali-property-scam-red-flags-foreign-buyers",
+      "proposedTitle": "Bali Property Scams and Red Flags to Watch",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
+    },
+    {
+      "id": "bali-vs-dominican-republic-property",
+      "status": "pending",
+      "priority": 144,
+      "theme": "investment",
+      "atpType": "vs",
+      "primaryQuestion": "Bali vs the Dominican Republic for foreign property investors: how do they compare?",
+      "targetKeywords": [
+        "Bali vs Dominican Republic property",
+        "Caribbean vs Bali investment",
+        "Dominican Republic foreign ownership"
+      ],
+      "relatedQuestions": [
+        "Can foreigners own freehold in the Dominican Republic?",
+        "How do rental yields compare?",
+        "Which is closer for US buyers?"
+      ],
+      "proposedSlug": "bali-vs-dominican-republic-property-investment",
+      "proposedTitle": "Bali vs Dominican Republic Property Investment",
+      "category": "investment",
+      "isInsight": true,
+      "suggestedVenues": []
     }
   ]
 }
