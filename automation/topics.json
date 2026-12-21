@@ -3414,7 +3414,7 @@
     },
     {
       "id": "us-1031-exchange-bali-property",
-      "status": "pending",
+      "status": "published",
       "priority": 135,
       "theme": "tax",
       "atpType": "can",
@@ -3433,7 +3433,9 @@
       "proposedTitle": "Can You Use a 1031 Exchange to Buy Bali Property?",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "publishedAt": "2026-12-21",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/209"
     },
     {
       "id": "self-directed-ira-bali-property",
