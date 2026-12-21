@@ -9431,4 +9431,71 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "1031-exchange-bali-property-us-investors",
+    title: "Can You Use a 1031 Exchange to Buy Bali Property?",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 145,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-21",
+    metaDescription:
+      "Can a US investor use a 1031 exchange to buy Bali property? Under the tax code, US and foreign real estate are not like-kind. Here is what that means.",
+    body: `<p>No. A US investor cannot use a 1031 exchange to swap a US rental property for a villa or townhouse in Bali. Section 1031(h) of the Internal Revenue Code says real property in the United States and real property outside it are not of a like kind, so the exchange does not qualify for tax deferral.</p><p>That rule has applied in its current form since the 2017 tax act, which also limited Section 1031 to real property. If you sell a US rental and put the proceeds into a Bali off-plan purchase, the sale is an ordinary taxable sale. You report the gain for that tax year, and the timing windows that make a 1031 work, 45 days to identify a replacement and 180 days to close, do not rescue it.</p><p>Two things are worth knowing. First, the rule is about where the property sits. Two properties that are both outside the United States can still be like-kind to each other, so a later swap of one foreign property for another is a separate question for a US tax adviser. Second, a 1031 only defers tax. It does not remove it, so for many investors the real question is whether the gain is better taken now and the cash redeployed.</p><p>If you are weighing a sale to fund Bali, model the US tax bill first, then compare it with the Bali costs and local taxes. Our guides on <a href="/blog/indonesia-us-tax-treaty-bali-property-investors">the Indonesia and US tax treaty</a>, <a href="/blog/us-tax-reporting-bali-rental-income">reporting Bali rental income to the IRS</a> and <a href="/blog/bali-capital-gains-tax-foreign-seller">Indonesian tax when you sell</a> cover the next steps. This is general information, not tax or financial advice. Returns on any Bali property are a range, not a promise.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Does foreign real estate count as like-kind for a 1031 exchange?",
+        answer:
+          "Not against US property. Section 1031(h) treats real property inside the United States and real property outside it as not of a like kind, so you cannot exchange a US property for a Bali property and defer the gain.",
+      },
+      {
+        question: "What are the alternatives to defer US capital gains when investing abroad?",
+        answer:
+          "We have not found a general substitute for the 1031 deferral when the replacement is foreign property. Options depend on your facts, so ask a US cross-border tax adviser to compare taking the gain now against structures such as an installment sale.",
+      },
+      {
+        question: "Can I sell a US rental and put the proceeds into Bali?",
+        answer:
+          "Yes, you can sell and reinvest the cash. The sale is simply taxable in the year it closes, and the Bali purchase is a separate investment with its own Indonesian taxes and US reporting duties.",
+      },
+    ],
+    heroImage: "/blog/home-for-sale-sign-modern-house-exterior.webp",
+    gallery: [
+      {
+        url: "/blog/tax-planning-notepad-form-1040-sticky-note.webp",
+        alt: "Desk with a US Form 1040 income tax return, a notepad headed tax planning and a yellow sticky note reading need help",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/tax-documents-on-the-table-6863254/",
+      },
+      {
+        url: "/blog/hand-filling-form-1040-tax-clock-marble.webp",
+        alt: "Hand holding a pen over a US Form 1040 on a marble desk next to a small alarm clock and a card reading tax",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/person-filing-tax-documents-6863336/",
+      },
+      {
+        url: "/blog/bali-rice-terraces-aerial-golden-paddies.webp",
+        alt: "Aerial view of green and golden rice terraces among palm trees in the hills of Bali",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/aerial-view-of-lush-rice-terraces-in-bali-35386129/",
+      },
+    ],
+    citations: [
+      {
+        label: "US Code, 26 U.S.C. 1031 - Exchange of real property held for productive use or investment, subsection (h) on foreign real property and the 45 and 180 day rules. Tier 1: US government.",
+        url: "https://uscode.house.gov/us/usc/t26/s1031/",
+      },
+      {
+        label: "National Association of Realtors - Section 1031 like-kind exchange: a REALTOR guide. Tier 2: industry body.",
+        url: "https://www.nar.realtor/section-1031-like-kind-exchange",
+      },
+      {
+        label: "The Tax Adviser (AICPA) - Like-kind exchanges of real estate: building on the basics. Tier 2: professional accounting publication.",
+        url: "https://www.thetaxadviser.com/issues/2025/sep/like-kind-exchanges-of-real-estate-building-on-the-basics/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
