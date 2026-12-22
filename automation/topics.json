@@ -3439,7 +3439,7 @@
     },
     {
       "id": "self-directed-ira-bali-property",
-      "status": "pending",
+      "status": "published",
       "priority": 136,
       "theme": "tax",
       "atpType": "can",
@@ -3458,7 +3458,9 @@
       "proposedTitle": "Can a Self-Directed IRA Buy Bali Property?",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "publishedAt": "2026-12-22",
+      "prUrl": null
     },
     {
       "id": "fbar-fatca-bali-property-us-owners",
