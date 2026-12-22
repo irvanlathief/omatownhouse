@@ -9498,4 +9498,65 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "self-directed-ira-bali-property",
+    title: "Can a Self-Directed IRA Buy Bali Property?",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 146,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-22",
+    metaDescription:
+      "Can a self-directed IRA buy Bali property? Foreign real estate is not banned, but prohibited transaction rules block personal use. Here is how it works.",
+    body: `<p>In principle yes, but in practice it is narrow. US tax law does not ban foreign real estate inside a self-directed IRA, yet the prohibited transaction rules in Section 4975 of the Internal Revenue Code make a Bali townhouse a poor fit if you want to stay in it yourself. The IRA has to be the owner, the investor, and the only one who benefits.</p><p>The core problem is personal use. You, your spouse, your parents and your children are all disqualified persons. A holiday stay, a family visit or a discounted rental to any of them counts as a prohibited transaction. The penalty is severe. Under Section 408(e)(2), the account stops being an IRA from the first day of the year the transaction happens, so the whole balance can be treated as distributed and taxed, and an early withdrawal penalty may apply if you are under 59 and a half.</p><p>If you only want a pure investment, the mechanics are stricter than a normal purchase. The IRA pays the deposit and every instalment, and rent and sale proceeds go back into the IRA, not to you. Most custodians will not hold foreign real estate directly, so investors often turn to an IRA-owned LLC, which adds filing work. The IRS says foreign real estate held directly is not reportable on Form 8938 or the FBAR, but an interest in a foreign entity can be, so structure matters.</p><p>Indonesia adds a second test. Whatever holds the title must qualify under local foreign-ownership rules, as covered in our guides on <a href="/blog/freehold-vs-leasehold-bali">leasehold versus freehold</a> and <a href="/blog/hak-pakai-bali-foreign-buyers">Hak Pakai</a>. Rental income also still has US reporting questions, see <a href="/blog/us-tax-reporting-bali-rental-income">reporting Bali rental income to the IRS</a>. If you want a home you can use, buying with personal funds is usually simpler. This is general information, not tax or financial advice, and returns on any Bali property are a range, not a promise.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Are foreign properties allowed in a self-directed IRA?",
+        answer:
+          "The Internal Revenue Code does not prohibit them, but your custodian must agree to hold the asset, and many will not. Every dealing is still tested against the prohibited transaction rules in Section 4975.",
+      },
+      {
+        question: "What are the prohibited transactions for IRA real estate?",
+        answer:
+          "In short, any dealing between the IRA and a disqualified person, and any use of IRA assets for your own benefit. That covers selling to yourself, buying from family, using the property personally and paying yourself for work on it.",
+      },
+      {
+        question: "Can I use a personal villa if my IRA owns it?",
+        answer:
+          "No. Staying in an IRA-owned property yourself, even briefly, is a prohibited transaction, and the account can lose its IRA status from the start of that year.",
+      },
+    ],
+    heroImage: "/blog/piggy-bank-retirement-savings-coins.webp",
+    gallery: [
+      {
+        url: "/blog/senior-man-laptop-retirement-planning.webp",
+        alt: "Older man in a shirt and tie working at a laptop with a younger woman holding cash beside him, planning retirement savings",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/3823488/",
+      },
+      {
+        url: "/blog/tablet-growth-chart-portfolio-review.webp",
+        alt: "Hands holding a tablet that shows a blue bar chart of growth, next to a clipboard and pencil on a wooden desk",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/6476589/",
+      },
+    ],
+    citations: [
+      {
+        label: "US Code, 26 U.S.C. 4975 - Tax on prohibited transactions, including the definition of disqualified persons and the 15 percent initial tax. Tier 1: US government.",
+        url: "https://www.govinfo.gov/link/uscode/26/4975",
+      },
+      {
+        label: "IRS - Retirement topics: Prohibited transactions. Tier 1: US government.",
+        url: "https://www.irs.gov/retirement-plans/retirement-topics-prohibited-transactions",
+      },
+      {
+        label: "IRS - Comparison of Form 8938 and FBAR requirements, on foreign real estate and foreign entity interests. Tier 1: US government.",
+        url: "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
