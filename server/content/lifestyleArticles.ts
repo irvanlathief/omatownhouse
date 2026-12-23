@@ -9559,4 +9559,65 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "fbar-form-8938-us-owners-bali-property",
+    title: "FBAR and Form 8938 for US Owners of Bali Property",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 147,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-23",
+    metaDescription:
+      "Do US owners of Bali property need to file an FBAR or Form 8938? Direct real estate is not reportable, but Indonesian accounts and entities can be.",
+    body: `<p>Usually not for the property itself, but possibly for the bank accounts and entities around it. The IRS comparison chart lists foreign real estate held directly as not reportable on either the FBAR or Form 8938. What does trigger reporting is the money: an Indonesian bank account, or a company that owns the villa.</p><p>The FBAR (FinCEN Form 114) is required when the combined value of your foreign financial accounts goes above $10,000 at any point in the year. It goes to FinCEN, not the IRS, and the test adds up all accounts, so three accounts holding $4,000 each count. If you open a rupiah account to receive rent or pay instalments, as covered in our <a href="/blog/indonesian-bank-account-foreign-investor">guide to Indonesian bank accounts</a>, it is probably on your list.</p><p>Form 8938 is a separate IRS form filed with your tax return. For a single filer living in the US the threshold is generally more than $50,000 on the last day of the year or $75,000 at any time, and it is $100,000 and $150,000 for joint filers. Thresholds are higher if you live abroad, so check the current instructions. Filing one form does not replace the other.</p><p>Structure changes the answer. If a <a href="/blog/pt-pma-setup-bali-property">PT PMA</a> holds the title, the IRS says the real estate is not reportable by itself, but the foreign entity is a specified foreign financial asset, and its value includes the property for Form 8938. Other entity forms may also apply, so ask a US preparer before you sign. A leasehold or <a href="/blog/hak-pakai-bali-foreign-buyers">Hak Pakai</a> right held in your own name is the simpler case, though a preparer should confirm it.</p><p>Penalties are the reason to get this right. Form 8938 starts at $10,000 for a missed filing, and FBAR civil penalties are adjusted for inflation every year and are higher when the failure is willful. Rental income is reported separately, see <a href="/blog/us-tax-reporting-bali-rental-income">reporting Bali rental income to the IRS</a>. This is general information, not tax or financial advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Is foreign real estate itself reportable on Form 8938?",
+        answer:
+          "Not when you hold it directly. The IRS comparison chart says foreign real estate held directly is not reportable on Form 8938 or the FBAR. A foreign entity that owns the property is different, because the entity is a reportable asset.",
+      },
+      {
+        question: "When does an Indonesian bank account trigger an FBAR?",
+        answer:
+          "When the combined value of all your foreign financial accounts exceeds $10,000 at any time in the calendar year. The test aggregates accounts, so several small balances can add up to a filing.",
+      },
+      {
+        question: "What are the penalties for missing an FBAR?",
+        answer:
+          "FinCEN civil penalties are adjusted for inflation each year and are far higher for willful violations, which can reach the greater of a set amount or 50 percent of the account balance. Check the current table in 31 CFR 1010.821.",
+      },
+    ],
+    heroImage: "/blog/us-tax-forms-clipboard-calendar-flatlay.webp",
+    gallery: [
+      {
+        url: "/blog/financial-statement-review-pen-calculator-laptop.webp",
+        alt: "Hand pointing a pen at a financial statement table beside a calculator and laptop on a wooden desk",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/8292880/",
+      },
+      {
+        url: "/blog/us-dollar-bills-leather-wallet-white-table.webp",
+        alt: "Hand fanning US dollar bills beside a tan leather wallet on a white table",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/7680469/",
+      },
+    ],
+    citations: [
+      {
+        label: "IRS - Comparison of Form 8938 and FBAR requirements, including foreign real estate and foreign entities. Tier 1: US government.",
+        url: "https://www.irs.gov/businesses/comparison-of-form-8938-and-fbar-requirements",
+      },
+      {
+        label: "IRS - Instructions for Form 8938, Statement of Specified Foreign Financial Assets. Tier 1: US government.",
+        url: "https://www.irs.gov/instructions/i8938",
+      },
+      {
+        label: "eCFR - 31 CFR 1010.821, FinCEN civil penalty adjustments for FBAR violations. Tier 1: US government.",
+        url: "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-H/section-1010.821",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];

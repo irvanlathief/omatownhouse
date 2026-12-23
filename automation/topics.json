@@ -3464,7 +3464,7 @@
     },
     {
       "id": "fbar-fatca-bali-property-us-owners",
-      "status": "pending",
+      "status": "published",
       "priority": 137,
       "theme": "tax",
       "atpType": "do",
@@ -3483,7 +3483,8 @@
       "proposedTitle": "FBAR and Form 8938 for US Owners of Bali Property",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "publishedAt": "2026-12-23"
     },
     {
       "id": "uae-resident-tax-bali-rental-income",
