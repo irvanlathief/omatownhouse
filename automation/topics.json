@@ -3489,7 +3489,7 @@
     },
     {
       "id": "uae-resident-tax-bali-rental-income",
-      "status": "pending",
+      "status": "blocked",
       "priority": 138,
       "theme": "tax",
       "atpType": "do",
@@ -3508,7 +3508,8 @@
       "proposedTitle": "Do UAE Residents Pay Tax on Bali Rental Income?",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "blockedReason": "2026-12-24: could not obtain a Tier 1/2 source. Secondary guides conflict on the Indonesian rate for non-resident landlords (10% final vs 20% PPh 26) and the UAE-Indonesia treaty letting wording and UAE FTA pages were unreachable (session network allowlist blocks pajak.go.id, irs.gov, pwc.com, u.ae). Retry when those hosts are allowed."
     },
     {
       "id": "dubai-escrow-vs-bali-off-plan-protection",
