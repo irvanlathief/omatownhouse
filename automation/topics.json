@@ -3489,7 +3489,7 @@
     },
     {
       "id": "uae-resident-tax-bali-rental-income",
-      "status": "pending",
+      "status": "published",
       "priority": 138,
       "theme": "tax",
       "atpType": "do",
@@ -3508,7 +3508,9 @@
       "proposedTitle": "Do UAE Residents Pay Tax on Bali Rental Income?",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "publishedAt": "2026-12-25",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/215"
     },
     {
       "id": "dubai-escrow-vs-bali-off-plan-protection",
