@@ -9620,4 +9620,73 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "uae-residents-tax-bali-rental-income",
+    title: "Do UAE Residents Pay Tax on Bali Rental Income?",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 148,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-25",
+    metaDescription:
+      "Do UAE residents pay tax on Bali rental income? Indonesia taxes it at source, while the UAE levies no personal income tax on most individuals' rent.",
+    body: `<p>Yes, but to Indonesia, not to the UAE. Indonesia taxes rent from a Bali property where the property sits, and the UAE does not levy income tax on individuals. In practice a Dubai-based owner usually pays the Indonesian tax and then brings the rest home with no second layer on top.</p><p>On the UAE side, the government portal says the country does not levy income tax on individuals. Corporate tax is the other thing to check. The Ministry of Finance says personal income from employment, investments and unlicensed real estate is not subject to it, and the Federal Tax Authority guide adds that rent earned through a licence or business use is classed differently and can be taxed. So an individual letting a villa in their own name is the simple case. If you run lettings through a UAE company or a licensed activity, ask an adviser first.</p><p>On the Indonesian side, the treaty between Indonesia and the UAE follows the usual rule for immovable property, which lets the country where the property is located tax the rent. A non-resident individual generally faces 20 percent withholding on gross rent under PPh 26, the rate we set out in our guide to <a href="/blog/tax-for-foreign-property-owners-bali">Bali rental income tax for foreign owners</a>. Treaty relief depends on a Certificate of Domicile (the DGT form), certified by the tax authority in your country of residence and valid when the payment is made. Check which income it actually reduces before you count on it.</p><p>Compare this with a Dubai rental, where you keep the rent with no local income tax. A Bali villa pays Indonesian tax first. That is the price of holding it, and it belongs in your net yield, as walked through in our <a href="/blog/net-roi-bali-villa-calculation">net ROI calculation</a>. A holding company changes the picture, see <a href="/blog/pt-pma-profit-repatriation-bali">PT PMA profit repatriation</a>.</p><p>If you hold a US passport, the US taxes worldwide income whatever the UAE does, see <a href="/blog/us-tax-reporting-bali-rental-income">reporting Bali rental income to the IRS</a>. This is general information, not tax or financial advice, and any return from a Bali villa is a range, not a promise.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Does the UAE tax foreign rental income for individuals?",
+        answer:
+          "The UAE government portal says it does not levy income tax on individuals. Corporate tax can apply if rent is earned through a licence or a business, so the Ministry of Finance position on unlicensed real estate income covers the simple case of an individual owner.",
+      },
+      {
+        question: "Does the UAE-Indonesia tax treaty apply to rental income?",
+        answer:
+          "The treaty follows the standard rule that income from immovable property may be taxed where the property is located, so Indonesia keeps the right to tax Bali rent. Confirm the current text and any protocol with an Indonesian tax adviser.",
+      },
+      {
+        question: "Do I still file in Indonesia if I live in Dubai?",
+        answer:
+          "Rent paid to a non-resident is normally withheld at source under PPh 26, withheld by the tenant or manager. Whether you also need your own filing depends on your structure and tax residency, so ask a local adviser.",
+      },
+    ],
+    heroImage: "/blog/dubai-business-bay-canal-towers-night.webp",
+    gallery: [
+      {
+        url: "/blog/tax-documents-sticky-note-tabs-marble.webp",
+        alt: "Stack of tax paperwork with sticky note tabs reading Documents, Deductions and Tax Law on a white marble desk",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/tax-documents-6863338/",
+      },
+      {
+        url: "/blog/burj-khalifa-dubai-fountain-night.webp",
+        alt: "Burj Khalifa lit in blue at night above the illuminated Dubai Fountain",
+        credit: "Kadir Avsar, Pexels",
+        sourceUrl: "https://www.pexels.com/photo/burj-khalifa-in-dubai-united-arab-emirates-14749760/",
+      },
+    ],
+    citations: [
+      {
+        label: "UAE Government Portal - Taxation. Tier 1: UAE government.",
+        url: "https://u.ae/en/information-and-services/finance-and-investment/taxation",
+      },
+      {
+        label: "UAE Ministry of Finance - Cabinet Decision on natural persons undertaking a business or business activity. Tier 1: UAE government.",
+        url: "https://mof.gov.ae/en/news/ministry-of-finance-announces-issuance-of-uae-cabinet-decision-on-treatment-of-natural-persons-undertaking-a-business-or-business-activity/",
+      },
+      {
+        label: "UAE Federal Tax Authority - Real Estate Investment for Natural Persons, Corporate Tax Guide. Tier 1: UAE government.",
+        url: "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Real-Estate-Investment-for-natural-persons-22-10-2024.pdf",
+      },
+      {
+        label: "Indonesian Directorate General of Taxes - Income Tax Article 26 and treaty certificate of domicile. Tier 1: Indonesian government.",
+        url: "https://www.pajak.go.id/en/income-tax-article-26-income-tax-foreign-taxpayers",
+      },
+      {
+        label: "Prime Consult - Indonesia and UAE tax agreement text, Article 6 on immovable property. Tier 2: Indonesian tax adviser.",
+        url: "https://primeconsult.co.id/reg_tax_treaty/agreement-between-the-government-of-the-republic-of-indonesia-and-the-government-of-the-united-arab-emirate/",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
