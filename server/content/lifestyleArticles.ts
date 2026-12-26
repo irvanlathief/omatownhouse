@@ -9689,4 +9689,65 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "dubai-escrow-vs-bali-off-plan-buyer-protection",
+    title: "Dubai Escrow vs Bali Off-Plan Buyer Protection",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 149,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-26",
+    metaDescription:
+      "Dubai escrow vs Bali off-plan buyer protection: Dubai ring-fences payments by law, Indonesia does not require escrow, so you build protection into the contract.",
+    body: `<p>Dubai protects off-plan buyers with a legal escrow requirement. Bali does not. Under Dubai's Law No. 8 of 2007, a developer's sales receipts go into a project-specific escrow account at an approved bank. Indonesia has no statutory escrow for residential off-plan, so a Bali buyer protects a deposit through the contract and the payment structure.</p><p>If you know Dubai, this is the biggest mental adjustment. In Dubai the law decides where your instalments sit and what they can pay for. The funds belong to that one project and are released as construction progresses. Escrow does not guarantee a delivery date, and a stalled Dubai project can still leave you waiting, but your money is not mixed into the developer's general accounts.</p><p>Bali relies on other safeguards. Under PP No. 12 of 2021, a developer should not have you sign a <a href="/blog/ppjb-contract-bali-off-plan-explained">PPJB</a> until the land title is clear, the building permit (PBG) is issued and construction has reached about 20 percent. That stops you buying a rendering. It says nothing about where your later payments go, and a PPJB gives you a contractual claim, not a title. Our guide to <a href="/blog/bali-off-plan-deposit-protection">off-plan deposit protection</a> covers what happens if a developer fails.</p><p>You can narrow the gap yourself. Ask for payments tied to independently verified construction milestones, not calendar dates. Ask for a tri-party bank or notary holding arrangement, even though no law forces the developer to agree. Insist on a written refund and late-delivery penalty clause. Keep each tranche small. A developer who refuses every form of third-party holding is telling you something.</p><p>Compare the two honestly. Dubai gives you a legal floor and Bali gives you a negotiating position, so Bali demands more diligence from you and a lawyer you trust. See the <a href="/blog/bali-property-developer-vetting-guide">developer vetting guide</a> before you pay anything. This is general information, not legal or financial advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Does Bali have an escrow requirement for off-plan sales?",
+        answer:
+          "No. Indonesia has no statutory escrow requirement for residential off-plan sales. Payments normally go to the developer under the PPJB, so any bank or notary holding arrangement has to be negotiated into the contract.",
+      },
+      {
+        question: "What does Dubai's Law No. 8 of 2007 require of developers?",
+        answer:
+          "Developers selling off-plan units must collect buyer payments in a separate escrow account for each project, held with a bank approved by the Dubai Land Department, and use the funds for that project. Read the current text and amendments on the Dubai legislation portal.",
+      },
+      {
+        question: "How can a Bali buyer replicate escrow protection?",
+        answer:
+          "Negotiate milestone-linked payments confirmed by an independent party, ask for a tri-party bank or notary holding account, and write refund and delay-penalty clauses into the PPJB. Have an independent Indonesian lawyer review it before you pay.",
+      },
+    ],
+    heroImage: "/blog/dubai-downtown-off-plan-towers-under-construction.webp",
+    gallery: [
+      {
+        url: "/blog/tower-crane-high-rise-under-construction-dusk.webp",
+        alt: "Yellow tower crane above a high-rise tower under construction at dusk with a finished apartment block beside it",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/low-angle-shot-of-a-high-rise-building-under-construction-7168457/",
+      },
+      {
+        url: "/blog/key-handover-clipboard-new-home-buyer.webp",
+        alt: "Hand passing a house key to a buyer while another person holds a contract on a clipboard",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/handing-over-the-keys-to-the-purchased-house-8482872/",
+      },
+    ],
+    citations: [
+      {
+        label: "Dubai Legislation Portal - Law No. 8 of 2007 Concerning Escrow Accounts for Real Estate Development in the Emirate of Dubai. Tier 1: Dubai government.",
+        url: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html",
+      },
+      {
+        label: "BPK JDIH - PP No. 12 of 2021, PPJB conditions including the 20 percent construction threshold. Tier 1: Indonesian government.",
+        url: "https://peraturan.bpk.go.id/Details/161842/pp-no-12-tahun-2021",
+      },
+      {
+        label: "BPK JDIH - Permen PUPR No. 11/PRT/M/2019 on the PPJB form and mandatory clauses. Tier 1: Indonesian government.",
+        url: "https://peraturan.bpk.go.id/Home/Details/128152/permen-pupr-no-11prtm2019-tahun-2019",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
