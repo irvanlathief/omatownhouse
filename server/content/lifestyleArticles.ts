@@ -9750,4 +9750,77 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-vs-florida-vacation-rental-investment",
+    title: "Bali vs Florida Vacation Rental Investment",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 150,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-29",
+    metaDescription:
+      "Bali vs Florida vacation rental investment for US buyers: ownership, licensing, taxes and yield ranges compared, with the trade-offs each market asks of you.",
+    body: `<p>For a US investor, Florida is the simpler vacation rental to own and Bali is the one that asks more of you in structure and paperwork. In Florida you buy the title outright in your own name. In Bali you hold a leasehold or Hak Pakai right, or a PT PMA company, and the way you rent the villa depends on that choice.</p><p>Licensing is where the two differ most. Florida's Department of Business and Professional Regulation licenses a vacation rental as a transient public lodging establishment, and the state's 6 percent sales tax applies to rentals of six months or less, with county tourist taxes and surtaxes on top. In Bali a foreign individual cannot hold the usual homestay permit, so the compliant route is a PT PMA with the right business registration, as set out in our <a href="/blog/short-term-rental-permit-bali-villa">short-term rental permit guide</a>.</p><p>Tax is closer than it looks. The IRS taxes a US person on worldwide income, so both properties go on Schedule E. A Bali villa adds Indonesian withholding, 20 percent of gross rent for a non-resident individual, which you can generally claim back as a foreign tax credit on Form 1116. It also depreciates over 30 years, not the 27.5 years for US residential rental. Our guide to <a href="/blog/us-tax-reporting-bali-rental-income">reporting Bali rental income to the IRS</a> walks through it, and <a href="/blog/fbar-form-8938-us-owners-bali-property">FBAR and Form 8938</a> covers the bank-account filings.</p><p>On returns, Colliers puts gross villa yields across Bali at roughly 4.4 to 6.9 percent, a range and not a promise, while <a href="/blog/bali-villa-occupancy-rates-investors">occupancy</a> in Bali has tended to sit around 60 to 75 percent. We have not found a comparable official Florida yield figure, so pull a current number for your target city and compare net, after tax, insurance and management. Entry cost is the clearer Bali advantage: OMA Townhouse founding-release leasehold pricing starts at 159,000 USD.</p><p>Florida also has its own condo risk. After Surfside, condo buildings of three or more habitable stories face milestone inspections and structural reserve studies, which can raise association fees. Check those reports before you buy any Florida condo.</p><p>Neither is the better choice for everyone. Florida gives you familiar law and direct title. Bali gives you a lower entry point and diversification, at the cost of a structure to maintain. This is general information, not financial, legal or tax advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "How do US short-term rental rules compare to Bali?",
+        answer:
+          "Florida requires a DBPR vacation rental license and collects 6 percent state sales tax on stays of six months or less, plus local taxes. Bali requires a tourism accommodation registration, and a foreign owner generally operates through a PT PMA because the homestay permit is limited to Indonesian citizens.",
+      },
+      {
+        question: "Which has the lower entry cost, Bali or Florida?",
+        answer:
+          "Bali usually has the lower entry point. OMA Townhouse founding-release leasehold pricing starts at 159,000 USD. Check current Florida listings in your target city to compare like for like, including insurance and association fees.",
+      },
+      {
+        question: "How do taxes differ for a US owner of a Bali villa?",
+        answer:
+          "You report both on Schedule E. A Bali villa adds Indonesian withholding on rent, creditable on Form 1116 under US rules, plus 30-year depreciation and possible FBAR and Form 8938 filings. Ask a US preparer to confirm your own position.",
+      },
+    ],
+    heroImage: "/blog/florida-beachfront-homes-pools-sandy-beach.webp",
+    gallery: [
+      {
+        url: "/blog/florida-mid-rise-condo-palm-trees-street.webp",
+        alt: "Six-storey Florida condo building with balconies, ground-floor shops and palm trees along a street under a clear blue sky",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/modern-apartment-building-with-palm-trees-31642742/",
+      },
+      {
+        url: "/blog/florida-keys-sunset-key-cottages-palms-waterfront.webp",
+        alt: "Pastel waterfront cottages among palm trees behind a stone seawall and wooden dock on Sunset Key, Florida",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/sunset-key-cottages-on-florida-15474948/",
+      },
+    ],
+    citations: [
+      {
+        label: "Florida Department of Revenue - Florida Sales and Use Tax brochure, transient rentals of six months or less. Tier 1: Florida government.",
+        url: "https://floridarevenue.com/Forms_library/current/brochure/gt800013.pdf",
+      },
+      {
+        label: "Florida DBPR - Vacation Rental and Timeshare Project Licensing Guide. Tier 1: Florida government.",
+        url: "https://www2.myfloridalicense.com/hotels-restaurants/licensing/vrtsp-guide/",
+      },
+      {
+        label: "Florida House of Representatives - HB 913 (2025) bill analysis, condo milestone inspections and structural integrity reserve studies. Tier 1: Florida government.",
+        url: "https://www.flsenate.gov/Session/Bill/2025/913/Analyses/h0913c.COM.PDF",
+      },
+      {
+        label: "IRS - Instructions for Schedule E (Form 1040), foreign rental property and 30-year depreciation. Tier 1: US government.",
+        url: "https://www.irs.gov/instructions/i1040se",
+      },
+      {
+        label: "Indonesian Directorate General of Taxes - Income Tax Article 26 for foreign taxpayers. Tier 1: Indonesian government.",
+        url: "https://www.pajak.go.id/en/income-tax-article-26-income-tax-foreign-taxpayers",
+      },
+      {
+        label: "Colliers Quarterly Property Market Report Q1 2026 Bali Hotel, gross villa yields. Tier 2: international adviser.",
+        url: "https://www.colliers.com/en-id/research/colliers-quarterly-property-market-report-q1-2026-bali-hotel",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
