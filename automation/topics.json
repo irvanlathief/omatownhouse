@@ -3539,7 +3539,7 @@
     },
     {
       "id": "bali-vs-florida-vacation-rental",
-      "status": "pending",
+      "status": "published",
       "priority": 140,
       "theme": "investment",
       "atpType": "vs",
@@ -3558,7 +3558,8 @@
       "proposedTitle": "Bali vs Florida Vacation Rental Investment",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "publishedAt": "2026-12-29"
     },
     {
       "id": "bali-vs-georgia-tbilisi-property",
