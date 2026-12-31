@@ -3564,7 +3564,7 @@
     },
     {
       "id": "bali-vs-georgia-tbilisi-property",
-      "status": "pending",
+      "status": "published",
       "priority": 141,
       "theme": "investment",
       "atpType": "vs",
@@ -3583,7 +3583,8 @@
       "proposedTitle": "Bali vs Georgia Property Investment Compared",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "publishedAt": "2026-12-31"
     },
     {
       "id": "bali-villa-seasonality-high-low-season",
