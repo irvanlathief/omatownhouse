@@ -9823,4 +9823,73 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-vs-georgia-tbilisi-property-investment",
+    title: "Bali vs Georgia Property Investment Compared",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 151,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2026-12-31",
+    metaDescription:
+      "Bali vs Georgia property investment for US and UAE buyers: Tbilisi ownership rules, gross yield ranges and Bali leasehold trade-offs, side by side.",
+    body: `<p>Tbilisi is the easier market to buy into and Bali is the one with the lower entry price for a villa-style asset. A foreigner can buy an apartment or house in Georgia in their own name, with no residency requirement. In Bali you hold a leasehold or Hak Pakai right, or a PT PMA company, as covered in our guide on <a href="/blog/foreigners-buy-property-bali">whether foreigners can buy property in Bali</a>.</p><p>On ownership, Georgia gives foreign buyers the same rights as citizens with one main exception: agricultural land. Law-firm guides say foreign individuals cannot acquire it, and registry classification decides what counts as agricultural, so a plot sold as "land" needs an extract from the national registry before you pay. Bali has its own land-status traps, which we cover in the <a href="/blog/freehold-vs-leasehold-bali">freehold vs leasehold</a> comparison.</p><p>On yield, Global Property Guide has shown Tbilisi gross rental yields of about 7 to 8 percent in 2025 and 2026, falling from above 10 percent in 2022, while Galt & Taggart put December 2025 at 8.6 percent. Colliers puts gross villa yields across Bali at roughly 4.4 to 6.9 percent. These are gross, headline figures built from asking rents and different methods, so compare net income after tax, management and vacancy. Georgian rental tax depends on how the landlord is registered, and sources disagree on the rate, so confirm it with the Revenue Service or a local adviser. For Bali, see <a href="/blog/uae-residents-tax-bali-rental-income">tax for UAE residents</a>.</p><p>The trade-off is the type of demand. Tbilisi rents are driven by city residents, relocated workers and visitors, and Galt & Taggart data shows rents flat in dollar terms over 2024 and 2025. Bali demand is tourism and long-stay driven, and a Dubai buyer may find the tourism-led profile familiar, as in our <a href="/blog/bali-vs-dubai-property">Bali vs Dubai</a> comparison. OMA Townhouse founding-release leasehold pricing starts at 159,000 USD.</p><p>Tbilisi suits an investor who wants freehold title to an urban apartment. Bali suits one who wants a tropical second home with rental upside and accepts a leasehold structure. Yields are ranges, not promises. This is general information, not financial, legal or tax advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Can foreigners own freehold land in Georgia?",
+        answer:
+          "Foreigners can generally own apartments, houses and commercial property in Georgia. Agricultural land is the main exception, and what counts as agricultural is set by the national registry, so check the plot's registered use before buying.",
+      },
+      {
+        question: "How do yields compare between Tbilisi and Bali?",
+        answer:
+          "Published gross yields for Tbilisi run from about 7 to 8.6 percent depending on the source, against roughly 4.4 to 6.9 percent gross for Bali villas per Colliers. Gross is not net, so compare income after tax, fees and vacancy. Not financial advice.",
+      },
+      {
+        question: "Which is easier for a UAE-based buyer, Georgia or Bali?",
+        answer:
+          "Georgia has the simpler ownership path for an apartment, with direct title in your own name. Bali needs a leasehold, Hak Pakai or PT PMA structure, but offers a lower entry price for a villa-style home. Take local legal advice on either.",
+      },
+    ],
+    heroImage: "/blog/tbilisi-narikala-fortress-old-town-river-view.webp",
+    gallery: [
+      {
+        url: "/blog/tbilisi-bridge-of-peace-kura-river-sunset.webp",
+        alt: "Aerial view of the glass Bridge of Peace crossing the Kura River in Tbilisi, with autumn trees and city rooftops in evening light",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/aerial-view-of-tbilisi-highlighting-bridge-of-peace-35394497/",
+      },
+      {
+        url: "/blog/tbilisi-old-town-church-dome-rooftops-aerial.webp",
+        alt: "Aerial view of a green-domed brick church among terracotta rooftops and a car-filled square in Tbilisi old town",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/photo-of-an-old-town-with-a-church-7539985/",
+      },
+    ],
+    citations: [
+      {
+        label: "Global Property Guide - Gross rental yields in Georgia: Tbilisi and Batumi. Tier 2: property research publisher.",
+        url: "https://www.globalpropertyguide.com/asia/georgia/rental-yields",
+      },
+      {
+        label: "Colliers Quarterly Property Market Report Q1 2026 Bali Hotel, gross villa yields. Tier 2: international adviser.",
+        url: "https://www.colliers.com/en-id/research/colliers-quarterly-property-market-report-q1-2026-bali-hotel",
+      },
+      {
+        label: "Legal.ge - Can foreigners buy land in Georgia? Agricultural rules. Tier 2: Georgian law firm.",
+        url: "https://legal.ge/en/service/civil-law-en/agricultural-land-transactions-en",
+      },
+      {
+        label: "Nomos Georgia - Can a foreigner own land or real estate in Georgia? Tier 2: Georgian law firm.",
+        url: "https://nomosgeorgia.com/can-a-foreigner-own-land-or-real-estate-in-georgia/",
+      },
+      {
+        label: "Galt & Taggart - Tbilisi Residential Real Estate report. Tier 2: Georgian investment bank research.",
+        url: "https://ramad.bog.ge/s3/galt/Tbilisi-Residential-Real-Estate_ENG_February-2025-1.pdf",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
