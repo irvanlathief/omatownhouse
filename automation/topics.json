@@ -3584,7 +3584,8 @@
       "category": "investment",
       "isInsight": true,
       "suggestedVenues": [],
-      "publishedAt": "2026-12-31"
+      "publishedAt": "2026-12-31",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/219"
     },
     {
       "id": "bali-villa-seasonality-high-low-season",
