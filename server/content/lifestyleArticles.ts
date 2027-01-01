@@ -9892,4 +9892,73 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+  {
+    slug: "bali-villa-seasonality-rental-income",
+    title: "Bali Villa Seasonality and Rental Income",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 152,
+    isInsight: true,
+    author: "OMA Townhouse",
+    publishedAt: "2027-01-01",
+    metaDescription:
+      "Bali villa seasonality explained for US and UAE investors: BPS monthly arrivals, high season vs low season, and how to budget rental income for a soft quarter.",
+    body: `<p>Bali villa rental income swings through the year, with the strongest demand around July and August and again at the end of December, and the softest stretch in the wet months after that. Statistics Indonesia (BPS) Bali data shows the shape: about 591,000 direct foreign arrivals in April 2025, 602,000 in May and about 697,000 in July, the highest month reported up to that point. That is a swing of roughly 15 to 18 percent between April and July, inside a year that reached about 6.95 million direct foreign arrivals.</p><p>Bali's rainy season typically runs from around November to March, though BMKG, the national weather agency, shows the onset and end shift from year to year. Rain does not close the island. It changes who travels and for how long. Dubai readers will recognise the pattern from their own summer lull, only here the quiet months are wet rather than hot.</p><p>Agency blogs quote high season nightly rates anywhere from 30 to 60 percent above low season, and occupancy bands that do not agree with each other. Those are marketing figures, not audited data, so we do not rely on them here. Treat any single percentage with caution, and ask a manager for your own property's monthly booking history.</p><p>For a budget, the useful habit is to model the year in quarters rather than at one flat average. Assume a softer quarter of income, price it with a lower nightly rate or a monthly stay (see our guide to <a href="/blog/bali-villa-nightly-rate-pricing-strategy">nightly rate pricing</a>), and only then add the peak. Our notes on <a href="/blog/bali-villa-occupancy-rates-investors">villa occupancy rates</a> and <a href="/blog/long-term-vs-short-term-rental-bali-villa">long-term vs short-term rental</a> cover the two levers.</p><p>An inland townhouse in Kaba Kaba draws a different guest from a beach club strip, often longer stays and repeat visitors, which can flatten the curve. That is an argument to test with real booking data, not a promise. Yield and occupancy are ranges, not guarantees. This is general information, not financial, legal or tax advice.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "Which months are high season in Bali?",
+        answer:
+          "Demand usually peaks around July and August and again from late December into early January. BPS Bali recorded about 697,000 direct foreign arrivals in July 2025, against about 591,000 in April. Exact dates shift each year.",
+      },
+      {
+        question: "How should I price a villa in the rainy season?",
+        answer:
+          "Most managers lower the nightly rate and push monthly or long-stay bookings, rather than leave dates empty. Budget the wet months conservatively and ask your manager for last year's booking history before you set rates.",
+      },
+      {
+        question: "What do BPS monthly arrivals show?",
+        answer:
+          "They show direct foreign arrivals by month, and the gap between quieter and busier months is visible but not extreme. Arrivals are an island-wide demand signal, not your villa's occupancy. Not financial advice.",
+      },
+    ],
+    heroImage: "/blog/tropical-palms-storm-clouds-wet-season.webp",
+    gallery: [
+      {
+        url: "/blog/crowded-resort-beach-peak-holiday-season.webp",
+        alt: "Aerial view of a crowded coastal resort beach with swimmers in floats and families on wet sand, illustrating peak holiday season demand (not Bali)",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/28074635",
+      },
+      {
+        url: "/blog/tropical-pool-villa-aerial-turquoise-lagoon.webp",
+        alt: "Top-down drone view of a private plunge pool beside a thatched tropical villa deck over turquoise lagoon water (not Bali)",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/3155693",
+      },
+    ],
+    citations: [
+      {
+        label: "BPS-Statistics Indonesia Bali Province - Tourism Overview in Bali Province, April 2025. Tier 1: official statistics.",
+        url: "https://bali.bps.go.id/en/pressrelease/2025/06/02/717964/-tourism-overview-in-bali-province-april-2025.html",
+      },
+      {
+        label: "BPS-Statistics Indonesia Bali Province - Tourism Overview in Bali Province, May 2025. Tier 1: official statistics.",
+        url: "https://bali.bps.go.id/en/pressrelease/2025/07/01/717970/perkembangan-pariwisata-provinsi-bali-mei-2025.html",
+      },
+      {
+        label: "Antara - Bali records 697,000 foreign tourist arrivals in July, highest in 2025 (reporting BPS data). Tier 3: news.",
+        url: "https://en.antaranews.com/news/377229/bali-records-697000-foreign-tourist-arrivals-in-july-highest-in-2025",
+      },
+      {
+        label: "Antara Mataram - Bali's foreign tourist arrivals rise nearly 10 pct in 2025, BPS says. Tier 3: news.",
+        url: "https://mataram.antaranews.com/berita/527834/balis-foreign-tourist-arrivals-rise-nearly-10-pct-in-2025-bps-says",
+      },
+      {
+        label: "BMKG - Weather forecast for Bali Province. Tier 1: national weather agency.",
+        url: "https://www.bmkg.go.id/en/cuaca/prakiraan-cuaca/51",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];

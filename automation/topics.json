@@ -3589,7 +3589,7 @@
     },
     {
       "id": "bali-villa-seasonality-high-low-season",
-      "status": "pending",
+      "status": "published",
       "priority": 142,
       "theme": "investment",
       "atpType": "when",
@@ -3608,7 +3608,8 @@
       "proposedTitle": "Bali Villa Seasonality and Rental Income",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "publishedAt": "2027-01-01"
     },
     {
       "id": "bali-property-scam-red-flags",
