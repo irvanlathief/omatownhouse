@@ -3614,7 +3614,7 @@
     },
     {
       "id": "bali-property-scam-red-flags",
-      "status": "drafting",
+      "status": "published",
       "priority": 143,
       "theme": "due-diligence",
       "atpType": "what",
@@ -3633,7 +3633,9 @@
       "proposedTitle": "Bali Property Scams and Red Flags to Watch",
       "category": "investment",
       "isInsight": true,
-      "suggestedVenues": []
+      "suggestedVenues": [],
+      "publishedAt": "2027-01-02",
+      "prUrl": "https://github.com/irvanlathief/omatownhouse/pull/223"
     },
     {
       "id": "bali-vs-dominican-republic-property",
