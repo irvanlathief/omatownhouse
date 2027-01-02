@@ -9961,4 +9961,82 @@ export const LIFESTYLE_ARTICLES: LifestyleArticleSeed[] = [
     ],
     layoutVariant: "qa",
   },
+
+  {
+    slug: "bali-property-scam-red-flags-foreign-buyers",
+    title: "Bali Property Scams and Red Flags to Watch",
+    category: "investment",
+    imageUrl: null,
+    sortOrder: 153,
+    metaDescription:
+      "Bali property scams and red flags for foreign buyers: certificate checks, nominee deals, agricultural land and deposit pressure, and how to test each one.",
+    body: `<p>The clearest red flags in Bali property for foreign buyers are a seller who cannot show a registered certificate, pressure to pay a deposit before checks are done, and any deal that puts title in an Indonesian friend's name. Each one can be tested before money moves, and a licensed notary (PPAT) can run the tests for you remotely.</p><p>Start with the certificate. Only a certificate registered by the national land agency, <a href="https://www.atrbpn.go.id" data-external="true">ATR/BPN</a>, is title. Village tax records such as Girik or Letter C are not, and a seller who can only show those is a reason to walk away. Have your PPAT confirm the owner, plot boundaries and any mortgage at the BPN office itself, never from a photocopy or a WhatsApp photo. ATR/BPN also runs the Sentuh Tanahku app for land data checks, and Ministry of Finance material describes it that way. Install it only from the official app stores, and treat it as one check among several.</p><p>Nominee deals are the second big one. Article 26(2) of the Basic Agrarian Law makes any transfer of freehold (Hak Milik) to a foreigner void, and Bali Perda No. 4 of 2026 added criminal penalties for nominee land arrangements. Our <a href="/blog/bali-nominee-arrangement-property-risks">nominee guide</a> explains why a friendly local name on the certificate gives you no enforceable claim. Legal routes for a foreigner are leasehold, Hak Pakai or a PT PMA company.</p><p>Third, check what the land may be used for. Agricultural land sold as a villa plot is a common trap, and Bali Governor's Instruction No. 5 of 2025 bans rice field conversion in six regencies. Ask to see the spatial zoning and the building approval (PBG under PP No. 16/2021). See our notes on <a href="/blog/bali-land-use-zoning-for-villa-investors">land use zoning</a>.</p><p>Fourth, read the payment terms. Under Permen PUPR No. 11/PRT/M/2019, a developer should not sign a PPJB until construction reaches 20 percent, the title is clear and the PBG is issued. Pay only to a company account that matches the contract, never a personal account, and tie tranches to construction milestones. Our guides to <a href="/blog/bali-property-developer-vetting-guide">developer vetting</a> and <a href="/blog/bali-off-plan-deposit-protection">deposit protection</a> go deeper. This is general information, not legal or financial advice. Have an independent Indonesian lawyer review every document before you pay.</p>`,
+    venues: [],
+    faq: [
+      {
+        question: "How do I verify a Bali land certificate?",
+        answer:
+          "Ask a licensed PPAT notary to check the original certificate at the local ATR/BPN land office, confirming the registered owner, plot boundaries and any mortgage. Do not rely on a photocopy or a photo sent by message. The Sentuh Tanahku app from ATR/BPN can support the check, but it does not replace the notary.",
+      },
+      {
+        question: "Are nominee deals a red flag in Bali?",
+        answer:
+          "Yes. Article 26(2) of the Basic Agrarian Law voids any transfer of Hak Milik to a foreigner, and Bali Perda No. 4 of 2026 added criminal penalties for nominee land arrangements. A seller or agent who suggests holding title in a local name is a warning sign. Legal routes are leasehold, Hak Pakai or a PT PMA company.",
+      },
+      {
+        question: "Who do I report Bali property fraud to?",
+        answer:
+          "Speak to an independent Indonesian lawyer first, keep every message and payment record, and tell your PPAT. A lawyer can advise on filing a police report and on the civil steps open to you. This is general information, not legal advice.",
+      },
+    ],
+    publishedAt: "2027-01-02",
+    isInsight: true,
+    author: "OMA Townhouse",
+    heroImage: "/blog/offer-paper-handed-across-table-pressure-to-sign.webp",
+    gallery: [
+      {
+        url: "/blog/bali-rice-terraces-drone-top-down-agricultural-land.webp",
+        alt: "Top-down drone view of terraced rice paddies divided by a narrow stream, illustrating agricultural land that cannot legally be built on as a villa plot",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/2480619/",
+      },
+      {
+        url: "/blog/judge-gavel-wooden-block-dark-desk.webp",
+        alt: "A hand holding a wooden gavel above its sound block on a dark desk, representing the legal disputes that follow a void property deal",
+        credit: "Pexels",
+        sourceUrl: "https://www.pexels.com/photo/6077326/",
+      },
+    ],
+    citations: [
+      {
+        label: "Indonesia Basic Agrarian Law (UUPA), Law No. 5 of 1960, Article 26(2). Tier 1: primary legislation.",
+        url: "https://peraturan.go.id/peraturan/view.html?id=11e44c4ea27e84bfa3100000fb5a0c5a",
+      },
+      {
+        label: "Seven Stones Indonesia Real Estate - Bali Perda No. 4 of 2026 bans nominee land arrangements. Tier 2: industry adviser.",
+        url: "https://realestate.sevenstonesindonesia.com/bali-officially-bans-nominee-practice-for-land-ownership/",
+      },
+      {
+        label: "Emerhub - Bali criminalizes rice field conversions (Governor's Instruction No. 5/2025). Tier 2: expat legal firm.",
+        url: "https://emerhub.com/news/bali-criminalizes-rice-field-conversions/",
+      },
+      {
+        label: "PP No. 16/2021: PBG building approval (BPK). Tier 1: regulation.",
+        url: "https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021",
+      },
+      {
+        label: "Permen PUPR No. 11/PRT/M/2019: PPJB pre-sale agreement system (BPK). Tier 1: regulation.",
+        url: "https://peraturan.bpk.go.id/Details/128152/permen-pupr-no-11prtm2019-tahun-2019",
+      },
+      {
+        label: "Ministry of Finance DJKN - Sekilas Mengenal Aplikasi Sentuh Tanahku (ATR/BPN land app). Tier 1: government.",
+        url: "https://www.djkn.kemenkeu.go.id/kpknl-metro/baca-artikel/12931/Sekilas-Mengenal-Aplikasi-Sentuh-Tanahku.html",
+      },
+      {
+        label: "Ministry of ATR/BPN: National Land Agency. Tier 1: official.",
+        url: "https://www.atrbpn.go.id",
+      },
+    ],
+    layoutVariant: "qa",
+  },
 ];
